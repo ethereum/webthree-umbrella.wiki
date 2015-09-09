@@ -16,6 +16,13 @@ git submodule update --init --remote . # to update all submodules
 git submodule update --init --remote submodule_name # to update one submodule
 ```
 
+#### pull repository && submodules
+
+```bash
+git pull
+git submodule update --init .
+```
+
 #### pull changes from branch to submodule
 
 ```bash
