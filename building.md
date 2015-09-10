@@ -51,6 +51,9 @@ cmake ..
 make -j 8
 cd ../..
 
+# clone web3.js
+git clone https://github.com/ethereum/web3.js
+
 # build webthree
 git clone https://github.com/ethereum/webthree
 cd webthree
