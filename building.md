@@ -14,6 +14,55 @@ make -j 8
 
 ## Building modules separately
 
+### Using our helper scripts
+
+Instead of using the umbrella project one can also build each module and its dependencies separately. 
+
+####1. Clone the helper repo
+
+```bash
+git clone https://github.com/ethereum/webthree-helpers
+```
+
+####2. Clone/update the repos for the project you want to build
+
+Then issue this command if you want to say, get solidity and its dependencies:
+
+```bash
+webthree-helpers/scripts/ethupdate.sh --no-push --simple-pull --project solidity
+```
+
+Valid project values are:
+ - webthree-helpers
+ - libweb3core
+ - libethereum
+ - solidity
+ - webthree
+ - alethzero
+ - mix
+ - all
+
+####3. Build the repos for the project you want to build
+
+Finally issue this command to build solidity and its dependencies.
+
+```bash
+webthree-helpers/scripts/ethbuild.sh --no-git --cores 16 --project solidity
+```
+
+As with above you can replace solidity for any project.
+
+The value of `--cores` is the number of cores the underlying builder program will try to utilize for parallel building.
+
+#### Miscellaneous info about the helper scripts
+
+Both `ethupdate.sh` and `ethbuild.sh` have their own set of arguments. To learn more about them issue a call for `--help`.
+
+If you plan to use those scripts often I would advise copying them into some kind of user local binary directory that you have added to the `PATH`, like say `~/.local/bin` so that you can work without relative directories.
+
+
+
+### Manual way
 ```bash
 # build third party libraries
 git clone https://github.com/ethereum/webthree-helpers
