@@ -54,6 +54,12 @@ As with above you can replace solidity for any project.
 
 The value of `--cores` is the number of cores the underlying builder program will try to utilize for parallel building.
 
+You can append any extra arguments to the end of the `ethbuild.sh` script and they will be simply forwarded to the cmake configure phase. So if say, you wanted to build without openCL and LLVM dependencies you would change the above command to
+
+```bash
+webthree-helpers/scripts/ethbuild.sh --no-git --cores 16 --project solidity -DEVMJIT=0 -DETHASHCL=0
+```
+
 #### Miscellaneous info about the helper scripts
 
 Both `ethupdate.sh` and `ethbuild.sh` have their own set of arguments. To learn more about them issue a call for `--help`.
