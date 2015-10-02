@@ -8,9 +8,10 @@ We have binaries for common platforms:
 * For advanced users, **Ubuntu** and **Homebrew** and **Chocolatey** see the more detailed [install guide](Installing Clients).
 
 Once installed, you can check some links on usage below:
-* [[Using Ethereum CLI Client]]
+* [Using Ethereum CLI Client](https://gavofyork.gitbooks.io/turboethereum/content/getting_started.html)
 * [[Using AlethZero]] (the Ethereum graphical interface)
-but for a more in-depth usage guide it's recommended to read the [gitbook](https://gavofyork.gitbooks.io/turboethereum/content/index.html)
+
+But for a more in-depth usage guide it's recommended to read the [gitbook](https://gavofyork.gitbooks.io/turboethereum/content/index.html)
 
 If you like the idea of developing on Ethereum, the best development platform currently is Ubuntu 14.04 with the QtCreator IDE. If you would like to know more about building Ethereum for your platform you'll want to inspect:
 
