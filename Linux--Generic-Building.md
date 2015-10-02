@@ -138,9 +138,20 @@ cd ../..
 
 ```
 
+## Optional - Tests
+To enable support for the common Ethereum unit tests (CEUT), clone the tests repository into the same path as cpp-ethereum and checkout the develop branch:
 
+```
+git clone https://github.com/ethereum/tests
+cd tests
+git checkout develop
+cd ..
+```
 
-
-
+You will also need to set the Tests Path in your bashrc/zshrc:
+```sh
+# - set ethereum tests path -
+export ETHEREUM_TEST_PATH=/path/to/tests/
+```
 
 
