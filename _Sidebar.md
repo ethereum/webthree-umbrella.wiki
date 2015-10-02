@@ -1,5 +1,5 @@
 ### Using
-* [[Installing clients]]
+* [Installing clients](https://gavofyork.gitbooks.io/turboethereum/content/chapter1.html)
 * [[Using AlethZero]]
 * [[Using Ethereum CLI Client]]
 * [[Test Universal Plug and Play]]
