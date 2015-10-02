@@ -1,17 +1,10 @@
 The library code exists as several separate projects:
 
-* Fundamental ÐΞV-software, namespace `dev`:
- 
-
-
-* (libweb3core) -- Web3 core libraries
+* (libweb3core) -- Web3 core libraries, namespace `dev`:
   - **libp2p**: ÐΞV Peer networking framework, namespace `dev::p2p`.
   - **libdevcore** Core components used by Peer library, Ethereum, Whisper and Swarm along with other related projects. Only depends on Boost.
   - **libdevcrypto** Core crypto components used by Peer library, Ethereum, Whisper and Swarm along with other related projects. Includes RLP and the Merkle Patricia tree. Depends on libsecp256k1 and libcrypto++.
   - **rlp** An RLP encoding tool
-
-
-* **libwhisper**: The Whisper software, namespace `dev::shh`.
 
 * **libswarm**: The Swarm software, namespace `dev::bzz`.
 
@@ -28,7 +21,14 @@ The library code exists as several separate projects:
   - **libtestutils** Utilities for testing code
 
 
-* **libwebthree**: Amalgamation of all projects, and includes a DB multiplexing class. Namespace `dev`.
+* (webthree): Amalgamation of webthree specific libraries and binaries.
+  - **libwhisper**: The Whisper software, namespace `dev::shh`.
+  - **libwebthree** Webthree libraries
+  - **libweb3jsonrpc** library offering JSON-RPC interface
+  - **libjsengine** Javascript core library
+  - **libjsconsole** Helper library for the Javascript console functionality 
+  - **eth** The Command Line Client
+
 
 In addition to these libraries, a set of third-party libraries are also distributed alongside the core libraries including:
 
