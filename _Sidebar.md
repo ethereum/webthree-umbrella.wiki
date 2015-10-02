@@ -3,7 +3,6 @@
 * [[Using AlethZero]]
 * [Using Ethereum CLI Client](https://gavofyork.gitbooks.io/turboethereum/content/getting_started.html)
 * [[Test Universal Plug and Play]]
-* [[Configure a Server]]
 * [[Local Test Net]]
 * [Tests Specification](https://github.com/ethereum/tests/wiki)
 
