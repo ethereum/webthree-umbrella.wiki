@@ -18,4 +18,4 @@
 * [[Overview]]
 * [[Namespaces]]
 * [[House style]]
-* [Coding Standards](https://raw.githubusercontent.com/ethereum/cpp-ethereum/develop/CodingStandards.txt)
+* [Coding Standards](https://raw.githubusercontent.com/ethereum/wethree-umbrella/develop/CodingStandards.txt)
