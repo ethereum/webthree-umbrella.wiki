@@ -1,7 +1,7 @@
 ### Using
 * [Installing clients](https://gavofyork.gitbooks.io/turboethereum/content/chapter1.html)
-* [[Using AlethZero]]
 * [Using Ethereum CLI Client](https://gavofyork.gitbooks.io/turboethereum/content/getting_started.html)
+* [Using Mix](https://gavofyork.gitbooks.io/turboethereum/content/mix.html)
 * [[Test Universal Plug and Play]]
 * [[Local Test Net]]
 * [Tests Specification](https://github.com/ethereum/tests/wiki)
