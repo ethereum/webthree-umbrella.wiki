@@ -4,7 +4,7 @@
 * [Using Mix](https://gavofyork.gitbooks.io/turboethereum/content/mix.html)
 * [[Test Universal Plug and Play]]
 * [[Local Test Net]]
-* [Tests Specification](https://github.com/ethereum/tests/wiki)
+* [Tests Wiki](https://github.com/ethereum/tests/wiki)
 
 ### Building
 * [[Building on Linux]]
