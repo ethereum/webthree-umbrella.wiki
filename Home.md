@@ -1,4 +1,4 @@
-Ethereum is a Decentralised Consensus-based Deterministic Transaction Resolution Platform. WebThree is Ethereum together with associated technologies to provide a comprehensive platform for decentralised applications.
+Ethereum is a Decentralised Consensus-based Deterministic Transaction Resolution Platform. Web3 is Ethereum together with associated technologies to provide a comprehensive platform for decentralised applications.
 
 In addition to the original whitepaper, there currently exists as a [formal specification](http://gavwood.com/Paper.pdf) and a number of core implementation and associated clients.
 
