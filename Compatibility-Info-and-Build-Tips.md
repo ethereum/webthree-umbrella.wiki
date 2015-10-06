@@ -241,6 +241,18 @@ The rest works like on Ubuntu. Don't forget to add `-DHEADLESS=1` to the cmake-c
 
 See issue https://github.com/ethereum/cpp-ethereum/issues/2858 for instructions on how to compile solc on Debian Jessie.
 
+## Arch
+
+The version of miniupnpc in the repos is too new for the ethereum client (see below). An easy fix is to build without UPNP support if you don't need it (uninstall miniupnpc).
+
+You might get the following error when building:
+```
+
+```
+To avoid this, run `cmake .. -DCMAKE_CXX_FLAGS="-fpermissive"`
+
+Mix requires the `qt5-graphicaleffects` package in order to run.
+
 ## Other Distributions
 
 The current ethereum client depends on an older version of libminiupnpc. The client has been successfully tested with libminiupnpc 1.6.2 which is the version Ubuntu currently uses.
