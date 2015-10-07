@@ -15,6 +15,8 @@ sudo apt-add-repository ppa:george-edison55/cmake-3.x
 
 Now add all the rest:
 
+**Note: If you just want to [build the Solidity compiler](https://github.com/ethereum/webthree-umbrella/wiki/Linux--Generic-Building#3-build-the-repos-for-the-project-you-want-to-build), you neither need LLVM nor Qt. **
+
 ```
 sudo apt-get -y update
 sudo apt-get -y install language-pack-en-base
