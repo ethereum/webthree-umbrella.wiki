@@ -1,5 +1,3 @@
-# THE PROCESS DESCRIBED HERE SHOULD BE OK. PLEASE REMOVE THIS HEADER IF IT WORKS FOR YOU.
-
 Although Mavericks is required for compiling the app, the app has been tested to run on 10.8, 10.9 and 10.10. 
 
 ## Build with Homebrew
@@ -24,6 +22,8 @@ Then `open /Applications/AlethZero.app`, `eth` (CLI) or `neth` (ncurses interfac
 For options and patches, see: https://github.com/ethereum/homebrew-ethereum
 
 ## Manual Build
+
+THE PROCESS DESCRIBED HERE MIGHT BE OUTDATED. PLEASE REMOVE THIS HEADER IF IT WORKS FOR YOU.
 
 ### Prerequisites
 * Latest Xcode on Mavericks (at least Xcode 5.1+).
