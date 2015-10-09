@@ -87,7 +87,7 @@ So having uploaded it, you'll have a URL. It'll look something like `pastebin.co
 
 In AlethZero or AlethFive, enter `URLHinting` in the browser address bar.
 
-In the text box labelled Hash, enter the hash from step 1. In the text box labelled URL, enter the URL from step 2. Make sure your URL is no more than 31 characters long and that when browsed it gives a pure text rendition of the bundle data from step 1.
+In the text box labelled `Hash`, enter the hash from step 1. In the text box labelled `URL`, enter the URL from step 2. Make sure your URL is no more than 31 characters long and that when browsed it gives a pure text rendition of the bundle data from step 1.
 
 Click the Suggest Hint button.
 
@@ -99,7 +99,7 @@ Now enter the address of your ÐApp. If you're on the Frontier network then at p
 
 Make sure the account it is coming from is correct and hit the `Reserve` button; this will cost you 5 ether. 
 
-You should see a bunch more options come up. (If you don't, just edit the name back and forth until you do.) Find the input box named `Content` and paste the bundle hash from earlier into it. This associates the ÐApp name with the bundle and completes the deployment.
+You should see a bunch more options come up. (If you don't, just edit the name back and forth until you do.) Find the input box named `Content` and paste the bundle hash from step 1 into it. This associates the ÐApp name with the bundle and completes the deployment.
 
 Once those transactions are mined, anyone typing your name into their AlethZero or AlethFive address bar will see you ÐApp!
 
