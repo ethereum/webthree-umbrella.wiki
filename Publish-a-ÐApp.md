@@ -64,6 +64,11 @@ Assuming we're in a directory with our two files, here's what we'd run:
 rlp assemble --dapp . dapp.html,path:/
 ```
 
+The three arguments refer to:
+- `--dapp` We wish to create an encrypted bundle for a ÐApp and output the base-64 content;
+- `.` The root directory for determining relative paths to the bundle's files;
+- `dapp.html,path:/` The file name `dapp.html` followed by the corresponding manifest's arguments, in this case we're giving it a path of `/`, denoting that it is the primary html page to be served.
+
 It will output something like this:
 
 ```
@@ -102,7 +107,3 @@ Make sure the account it is coming from is correct and hit the `Reserve` button;
 You should see a bunch more options come up. (If you don't, just edit the name back and forth until you do.) Find the input box named `Content` and paste the bundle hash from step 1 into it. This associates the ÐApp name with the bundle and completes the deployment.
 
 Once those transactions are mined, anyone typing your name into their AlethZero or AlethFive address bar will see you ÐApp!
-
-
-
-
