@@ -95,10 +95,13 @@ Click the Suggest Hint button.
 
 In AlethZero or AlethFive, enter `FixedFeeReg` in the browser address bar.
 
-Now enter the 
+Now enter the address of your ÐApp. If you're on the Frontier network then at present you can only register names of 9 or more characters; anything less will be ignored. Note: you can register only lower-case names.
 
+Make sure the account it is coming from is correct and hit the `Reserve` button; this will cost you 5 ether. 
 
+You should see a bunch more options come up. (If you don't, just edit the name back and forth until you do.) Find the input box named `Content` and paste the bundle hash from earlier into it. This associates the ÐApp name with the bundle and completes the deployment.
 
+Once those transactions are mined, anyone typing your name into their AlethZero or AlethFive address bar will see you ÐApp!
 
 
 
