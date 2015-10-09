@@ -1,6 +1,6 @@
-The latest TurboEthereum bundle (webthree-umbrella) now supports the loading of published DApps. This is a quick tutorial on how to publish your DApp.
+The latest TurboEthereum bundle (webthree-umbrella) now supports the loading of published ÐApps. This is a quick tutorial on how to publish your ÐApp.
 
-Let's assume you have a super-simple two file DApp composed of `dapp.html` and `dapp.sol`:
+Let's assume you have a super-simple two file ÐApp composed of `dapp.html` and `dapp.sol`:
 
 ```
 //dapp.sol
@@ -76,7 +76,7 @@ Keccak of RLP: a8cede4d755c67e60566895bdf6b60482191ded942ff448f72138b8ba9f1c189
 BGgS/vtQ8fWxyLxrpSioLFctnnGelal2rvCbCoKaRj1Ktb/51yW9hFdz6uh7OVTC3HK0J5V7QSOObZV+VHEC7N7RA1FriF+fDEnEuZ/BtwoME3frz9nNgx/b3cdfKt9Fw6ZDaVQJala84Czf8YvcK4RGk4x1Sswtt38HQHQeNptGhRT4OL2SmQ+G1HOpC5y/R8sSfgPV6khJK7v1u81J+IToWeKPiSMEshbn2AzoDq+/HPemnkKPdryKUwIx4ph3mpwiLYjFiLvy0EvGjh+XNdNOeAr4nDyVFRMQw5Sfb5zGgKSszEriS+pUXqLplrFsblbwdYWIBbLrI0B2ydi0HTxz0tsNR8pOzDG9V/v3qE8HNxJ4wtTW6xfjFCJ7orUZWOPjYSdCtVvMZ3Q2RGFYUiKK3POVdNl1WKhG/fEvpwr2LK+PjRCji1DdW21/+noytVPCU2iHKbe0/j21s/QAOUI6puE8ylh0CwshsdfEVmRchmAUN0Z4di3KnzVvWdEM5dpnfPV+JUaiDLv7+he0kVF5EcO53x5C0gKRdY7gljVDccf8+tJ9Xs4GlSwXsSmr+zkQ/81aCqkdA1e7Gi+Eifq6JDOl4/TeN6TmA1zScsxfVenv+6HFv/L1F7wzYSlZcVPbWPFta/V3HUeWB0QzggHCv3kFgV0vL3E6AiJv9HUCBztMsWBSpk++yvpGdQIQSYSjhIYoRJFyB++5AEuFOCSNIF3UfCwk2/W0xoo/FpwYAXh3LxtQve2AlUgQhP0IhXxjYPbg+Naay7nxqhlbIOST7qV3empSFhJ9qa434wneZBsCeJaOcqR2fAaJVa5mWcE+KJ5CkauGk9mkFKajpodz2NgL5otIfZg5Fqy9fDvRZFKC7SxI4a20ZtCjBXWcf2WG6oY8iYPKMbAqJ0HWDjWiYGWpg7HTC0HTETDDTXZJYHinOQj3zyDfkaRzTpIsagdAlceme2wkED1jaHO9ZFTV7K81IuTVhhJ381RxEhgNu8pcUwYUBtU8qhR8yz7e1GCw2/Z60m3mCQlil8vEjsyu4zg3tmCcIEaaZAqu6UUVC6MHFbUit5BAYUolIq23xrcdSAkOL6B5CPoU1nuP82VsST0SJ2HYcd6ppxakLVI+oHo61khn2zMYqDTyhiCWxzRBpaBAUjRLjnq+RKF3hngoY4/L7h4t/AQ4mulTLTpY+kNt9HR/Y2w0uNx3+y+PvCuPA/P3iv4dQHWFf43uRsceBjJfGu6Nv36iSNIXRv4EFOa9WN5e9GGcs4m7orIp2sSYyKQQmxRV2LBqRQHRWcjk1AOdn1wgOZzMd8g+HKBcz0LNZdQEpf2G2gCppxSrQ/wHP92sBqirZwjqXhnGnp06RKZ9ihdfenvtAGIBc4NIw4U+OKOYUvEn721tCDQhuwDzX4N0jGtxFbL+qF7XruKQBZguk/vdiOMMwLw1DWGGy6nCP+W9Tz+1nu0W5Yd4IqoajCE3T2t8SpMkIOHYLzPOJaEbSXTk69QIEG6N+7KlJ2Vv29+dFaofpquMCdxi4H1KZ2DyK+k2B2CYiUlek6GIU3jELOKovxl0CfSQiRV8ehCya2Iv6bAYDQjBvmdO9120BP2ANbqHyMoGu2B1Io4v0j/E4dFI6wMynJ+jU7eRQr1lYYX0tWaNw0hRKU/PgiZFQ38=
 ```
 
-The first line is the hash of the unencrypted Ðapp-bundle (`a8cede...f1c189`). The text following is the encrypted, base-64-encoded Ðapp-bundle.
+The first line is the hash of the unencrypted ÐApp-bundle (`a8cede...f1c189`). The text following is the encrypted, base-64-encoded ÐApp-bundle.
 
 We need to remember the hash for the third step. We'll use the encrypted bundle text in the next step.
 
@@ -96,7 +96,7 @@ In the text box labelled `Hash`, enter the hash from step 1. In the text box lab
 
 Click the Suggest Hint button.
 
-### Registering the Ðapp name
+### Registering the ÐApp name
 
 In AlethZero or AlethFive, enter `FixedFeeReg` in the browser address bar.
 
