@@ -47,7 +47,7 @@ There's the front-end. We'll assume it's a single file for now, but of course we
 
 Notice that it initialises the contract object with the right address (`theCounter = Counter.at...`) and also notice that it declares but doesn't define the web3 object (`var web3;`). There is magic afoot that will guarantee that whereever such a line is given, the real web3 object will appear come the time of viewing.
 
-Our deployment process (which will make the Ðapp work on anyone's AlethZero or AlethFive browser, and eventually under Mist, too) is a simple four-step process:
+Our deployment process (which will make the Ðapp work on anyone's AlethZero or AlethFive browser, and eventually under Mist, too) is a four-step process:
 
 - Assemble the bundle
 - Upload the bundle somewhere
