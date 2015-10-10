@@ -56,7 +56,7 @@ Our deployment process (which will make the Ðapp work on anyone's AlethZero or 
 
 ### Assemble the bundle
 
-Assembling the bundle is basically just building a zip-like chunk of data that contains all of our front-end assets, together with a manifest file. For this we use the `rlp` command and the `assemble` function.
+Assembling the bundle is basically just building a zip-like chunk of data that contains all of our front-end assets, together with a manifest file which describes how the assets are arranged from the point of view of a "virtual" web server. For this job, we use the `rlp` command and the `assemble` function.
 
 Assuming we're in a directory with our two files, here's what we'd run:
 
@@ -66,8 +66,8 @@ rlp assemble --dapp . dapp.html,path:/
 
 The three arguments refer to:
 - `--dapp` We wish to create an encrypted bundle for a ÐApp and output the base-64 content;
-- `.` The root directory for determining relative paths to the bundle's files;
-- `dapp.html,path:/` The file name `dapp.html` followed by the corresponding manifest's arguments, in this case we're giving it a path of `/`, denoting that it is the primary html page to be served.
+- `.` The root directory for determining relative paths to the bundle's files (alternatively, this can be a special [manifest](link_todo) file);
+- `dapp.html,path:/` The file name `dapp.html` followed by the corresponding manifest's arguments, in this case we're giving it a path of `/`, denoting that it is the primary html page to be served. We can do things like set the content-type or error code (for this example, the defaults will suffice). For complex projects, you'll want to make a manifest file.
 
 It will output something like this:
 
