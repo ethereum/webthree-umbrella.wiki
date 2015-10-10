@@ -21,7 +21,7 @@ Let's assume you've deployed `dapp.sol` to the network and it has address `XE04G
 <html>
 <head>
 <script>
-var web3;
+web3;
 var Counter = web3.eth.contract([{"constant":true,"inputs":[{"name":"","type":"bytes32"}],"name":"count","outputs":[{"name":"","type":"int256"}],"type":"function"},{"constant":false,"inputs":[{"name":"what","type":"bytes32"}],"name":"like","outputs":[],"type":"function"},{"constant":true,"inputs":[],"name":"best","outputs":[{"name":"","type":"bytes32"}],"type":"function"},{"anonymous":false,"inputs":[{"indexed":false,"name":"what","type":"bytes32"}],"name":"NewBest","type":"event"}]);
 var theCounter = Counter.at("XE04GJUKPKOU669P92W3QG0WCVCJ4JOYVD")
 </script>
@@ -45,14 +45,14 @@ theCounter.NewBest(function(e, r) {
 
 There's the front-end. We'll assume it's a single file for now, but of course we can support Ðapps of arbitrary complexity and size.
 
-Notice that it initialises the contract object with the right address (`theCounter = Counter.at...`) and also notice that it declares but doesn't define the web3 object (`var web3;`). There is magic afoot that will guarantee that whereever such a line is given, the real web3 object will appear come the time of viewing.
+Notice that it initialises the contract object with the right address (`theCounter = Counter.at...`) and also notice that it has a funny line mentioning the `web3` object (`web3;`). There is magic afoot that will guarantee that where ever such a line is given, the "real" `web3` object will appear come the time of viewing.
 
 Our deployment process (which will make the Ðapp work on anyone's AlethZero or AlethFive browser, and eventually under Mist, too) is a four-step process:
 
 - Assemble the bundle
 - Upload the bundle somewhere
 - Register the URL hint
-- Register the Ðapp name
+- Register the ÐApp name
 
 ### Assemble the bundle
 
