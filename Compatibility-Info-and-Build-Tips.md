@@ -243,13 +243,7 @@ See issue https://github.com/ethereum/cpp-ethereum/issues/2858 for instructions 
 
 ## Arch
 
-The version of miniupnpc in the repos is too new for the ethereum client (see below). An easy fix is to build without UPNP support if you don't need it (uninstall miniupnpc).
-
-You might get the following error when building:
-```
-
-```
-To avoid this, run `cmake .. -DCMAKE_CXX_FLAGS="-fpermissive"`
+The version of boost is too new for the ethereum client, follow: [#78](https://github.com/ethereum/webthree-umbrella/issues/78)
 
 Mix requires the `qt5-graphicaleffects` package in order to run.
 
