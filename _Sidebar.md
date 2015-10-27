@@ -15,6 +15,7 @@
 ### Codebase
 * [[Workflow]] **READ THIS FIRST**
 * [[Overview]]
+* [[Using-Continuous-Integration-while-developing]]
 * [[Namespaces]]
 * [[House style]]
 * [Coding Standards](https://raw.githubusercontent.com/ethereum/webthree-umbrella/develop/CodingStandards.txt)
