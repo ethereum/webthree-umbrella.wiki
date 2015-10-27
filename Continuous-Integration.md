@@ -8,11 +8,11 @@ Opening a Pull Request towards any of our repositories will initiate a PR build 
 
 ### Pull Requests with no cross-repo dependencies
 
-If your PR only needs the develop branch of all other projects in order to build then all you need to do is open a PR against the repository you are working on.
+If a PR only needs the develop branch of all other projects in order to build then all that needs to be done is to open a PR against a single repository.
 
 ### Pull Requests with cross-repo dependencies
 
-If on the other hand your changes need at least 1 other project to be in a branch other than develop then you need to let Jenkins know about that. The way we can do that is by specifying the dependencies in the description of the PR.
+If on the other hand the changes need at least 1 other project to be in a branch other than develop then Jenkins needs to know about that. The way this can be done is by specifying the dependencies in the description of a PR.
 
 
 ```
@@ -28,13 +28,13 @@ DEPENDS:
 }
 ```
 
-As can be seen above the way to do that is by giving at the very end of the PR desciption a `DEPENDS:` followed by a newline and then a valid json dictionary containing the repositories that should not be in develop and the branch names they should be in.
+As can be seen above this is done by giving at the very end of the PR desciption a `DEPENDS:` followed by a newline and then a valid json dictionary containing the repositories that should not be in develop and the branch names they should be in. Anything before the `DEPENDS:` is ignored by Jenkins.
 
 Nothing should follow that dictionary. It should be located at the end of the PR's description.
 
 Please note that the repo names should be absent of `-` and `.` and as such the json dictionary has to contain `webthreehelpers` instead of `webthree-helpers` and `web3js` instead of `web3.js`.
 
-Also note that it has to be valid json so all names must be properly quoted with double quotes.
+Also note that it has to be valid json so all names must be properly quoted with double/single quotes.
 
 The dictionary does not need to contain all repositories. Any repository not contained, is assumed to request the develop branch. If an invalid repository name is given it's ignored.
 
