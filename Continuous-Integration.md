@@ -38,7 +38,7 @@ Also note that it has to be valid json so all names must be properly quoted with
 
 The dictionary does not need to contain all repositories. Any repository not contained, is assumed to request the develop branch. If an invalid repository name is given it's ignored.
 
-Jenkins will try to find the given branches in the fork of the repository that the user who made the PR has. So if the user who made the PR is LefterisJP and the repository is libethereum then Jenkins will try to find the PR in https://github.com/LefterisJP/libethereum. If the branch is not found there, then the repository will default to develop. Jenkins should contain sufficient output at the beginning of each build to determine what branches it uses in building. 
+Jenkins will try to find the given branches in the fork of the repository that the user who made the PR has. So if the user who made the PR is LefterisJP and the repository is libethereum then Jenkins will try to find the PR in https://github.com/LefterisJP/libethereum. If the branch is not found there, then Jenkins will try to find it in the ethereum upstream. In libethereum's case here: https://github.com/ethereum/libethereum. If the branch is not found in either of them, then and only then the project's branch will default to develop. Jenkins should contain sufficient output at the beginning of each build to determine what branches it uses in building. 
 
 ### Don't build a Pull Request
 
