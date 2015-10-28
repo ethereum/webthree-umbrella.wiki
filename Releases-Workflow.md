@@ -14,4 +14,5 @@ Additional suffixes or labels may follow those 3 numbers. They should be separat
 
  - Merge Develop branch to release.
  - Increment develop's CMakeLists's version to the next version *Note*: Could be done automatically by Jenkins.
- - 
+ - Start a Jenkins Release build, specifying the version as a parameter. *Note*: Such a Jenkins job is not yet ready.
+ - If the build succeeds Jenkins should tag the version given as a parameter, push the tag to umbrella and upload the binaries to https://build.ethdev.com/cpp-binaries-data/ under a new directory with the given version name.
