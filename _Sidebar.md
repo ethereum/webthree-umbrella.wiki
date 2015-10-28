@@ -15,6 +15,7 @@
 ### Codebase
 * [[Workflow]] **READ THIS FIRST**
 * [[Overview]]
+* [[Releases Workflow]]
 * [[Continuous Integration]]
 * [[Namespaces]]
 * [[House style]]
