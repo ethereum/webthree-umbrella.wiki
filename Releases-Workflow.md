@@ -15,7 +15,7 @@ Additional suffixes or labels may follow those 3 numbers. They should be separat
 2. Release coordinator publishes first RC deadline and RC testing period
 3. On deadline, first RC is built and published.
 4. We have a period of RC testing. Binaries can be used by users, we update some of our nodes, etc.
-5. If bugs are found, they should be fixed, goto 4. If we have bugs, current RC is marked as a final version.
+5. If bugs are found, they should be fixed, goto 4. If no bugs, current RC is marked as a final version.
 
 ### Actions Taken for a Release
 
