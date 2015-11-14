@@ -69,5 +69,3 @@ After setting up the dependencies and running your first successful build, unles
 3. Re-run steps 2 & 3.
 
 #### Troubleshooting
-
-Note: C:\webthree-umbrella\build> cmake -DEVMJIT=0 to solve issue with release branch 
