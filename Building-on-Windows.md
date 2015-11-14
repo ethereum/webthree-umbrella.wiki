@@ -49,6 +49,7 @@ C:\webthree-umbrella\build> cmake .. # for cmake 3.x, or ...
 C:\webthree-umbrella\build> cmake -G "Visual Studio 12 2013 Win64" .. # for cmake 3.x x64 build
 ```
 Note: In-source build (running cmake in root directory) is not currently supported.
+
 #### 3. Compile with Visual Studio
 
 double click on `ethereum.sln`, open open project and then click `Build`, or:
@@ -68,3 +69,5 @@ After setting up the dependencies and running your first successful build, unles
 3. Re-run steps 2 & 3.
 
 #### Troubleshooting
+
+Note: C:\webthree-umbrella\build> cmake -DEVMJIT=0 to solve issue with release branch 
