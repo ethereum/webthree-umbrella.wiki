@@ -43,7 +43,7 @@ Using homebrew:
 Or, using MacPorts:
 
     port install boost +universal # this takes a while
-    port install cmake qt5-mac libcryptopp miniupnpc leveldb gmp rocksdb v8
+    port install cmake qt5 libcryptopp miniupnpc leveldb gmp rocksdb v8
     (probably missing libmicrohttpd and libjson-rpc-cpp)
 
 ### Clone source repo and create build folder
