@@ -239,7 +239,54 @@ The rest works like on Ubuntu. Don't forget to add `-DHEADLESS=1` to the cmake-c
 
 ### Jessie
 
-See issue https://github.com/ethereum/cpp-ethereum/issues/2858 for instructions on how to compile solc on Debian Jessie.
+Instructions on how to compile the Solidity compiler solc for Debian Jessie (as
+of 11/2015). These notes might be incomplete, but can hopefully still be
+helpful.
+
+Some non-obvious packages that will be needed (probably more):
+
+```
+apt-get install libedit-dev
+```
+
+We will also need LLVM in version 3.7:
+
+```
+# as root
+wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key | apt-key add -
+echo "deb http://llvm.org/apt/unstable/ llvm-toolchain-3.7 main" > /etc/apt/sources.list.d/llvm.list
+echo "deb-src http://llvm.org/apt/unstable/ llvm-toolchain-3.7 main" >> /etc/apt/sources.list.d/llvm.list
+apt-get update
+aptitude install llvm-3.7
+```
+
+Then install libcrypto++ from source, as we need version 5.6.2 and Jessie only
+has 5.6.1:
+
+```
+# as normal user
+git clone https://github.com/mmoss/cryptopp.git
+cd cryptopp
+scons --shared --prefix=$HOME
+```
+
+Now we should be ready to compile solc:
+
+```
+mkdir ethereum-workspace
+cd ethereum-workspace
+git clone https://github.com/ethereum/webthree-helpers
+./webthree-helpers/scripts/ethupdate.sh --no-push --simple-pull --project solidity
+./webthree-helpers/scripts/ethbuild.sh --no-git --cores 16 --project solidity -DCRYPTOPP_ROOT_DIR=$HOME -DTESTS=0 -DETHASHCL=0
+```
+
+If all went well this should work now:
+
+```
+./solidity/build/solc/solc --version
+```
+
+Some older instructions can be found in this issue: https://github.com/ethereum/cpp-ethereum/issues/2858 .
 
 ## Arch
 
