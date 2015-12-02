@@ -6,6 +6,7 @@ Please see [our book](https://gavofyork.gitbooks.io/turboethereum/content/index.
 
 If you like the idea of developing on Ethereum, the best development platform currently is Ubuntu 14.04 with the QtCreator IDE. If you would like to know more about building Ethereum for your platform you'll want to inspect:
 
+* [[Building on Fedora]]
 * [[Building on Ubuntu]]
 * [[Building on MacOS]]
 * [[Building on Windows]]
