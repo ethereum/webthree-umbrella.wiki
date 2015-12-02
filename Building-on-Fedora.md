@@ -5,10 +5,9 @@ It's a tentative guide to build on Fedora 23
 
 Before you can build the source, you need several tools and dependencies for the application to get started.
 
-
-'''
+```bash
 sudo dnf install llvm llvm-devel cmake boost boost-devel jsoncpp jsoncpp-devel leveldb leveldb-devel cryptopp cryptopp-devel miniupnpc miniupnpc-devel curl curl-devel argtable argtable-devel doxygen 
-
+```
 
 
 '''
