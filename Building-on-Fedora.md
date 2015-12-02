@@ -1,20 +1,24 @@
 
-It's a tentative guide to build on Fedora 23
-
-# Building for Fedora 23, 64 bit
+It's a tentative guide to build on Solidity on Fedora systems. The following guide has been tested on a Fedora 23, 64bit system.
 
 Before you can build the source, you need several tools and dependencies for the application to get started.
 
 ```bash
 sudo dnf install llvm llvm-devel cmake boost boost-devel jsoncpp jsoncpp-devel leveldb leveldb-devel cryptopp cryptopp-devel miniupnpc miniupnpc-devel curl curl-devel argtable argtable-devel doxygen 
 ```
+Unfortunately, the required library jsonrcp-cpp has to be build from source. Firstly, we need to download [Catch](https://github.com/philsquared/Catch), a framework for unit testing. Fedora has a package in its repository that should do that, call catch-devel, but the library jsonrcp-cpp expects it as a single header file catch.hpp in /usr/include. To avoid modification to jsonrcp-cpp source code, we can just get it using the following commands:
 
-
-'''
-
-We need to install catch. Fedora 23 has a package in its repository called catch-devel, but the library jsonrcp-cpp expects the library catch as a single file catch.hpp in /usr/include. We can get it using the following commands:
-
-'''
+```bash
 wget https://raw.githubusercontent.com/philsquared/Catch/master/single_include/catch.hpp
 sudo cp catch.hpp /usr/include/
-'''
+``` 
+We can now build jsonrcp-cpp
+```bash
+ git clone git://github.com/cinemast/libjson-rpc-cpp.git
+ cd libjson-rpc-cpp/
+ mkdir build
+ cd build/
+ cmake .. && make
+ sudo make install
+ sudo ldconfig
+```
