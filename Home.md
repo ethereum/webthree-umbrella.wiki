@@ -1,6 +1,6 @@
 Ethereum is a Decentralised Consensus-based Deterministic Transaction Resolution Platform. Web3 is Ethereum together with associated technologies to provide a comprehensive platform for decentralised applications.
 
-In addition to the original whitepaper, there currently exists as a [formal specification](http://gavwood.com/Paper.pdf) and a number of core implementation and associated clients.
+In addition to the [whitepaper](https://github.com/ethereum/wiki/wiki/White-Paper), there is a [formal specification](http://gavwood.com/Paper.pdf) and a number of core implementations and associated clients.
 
 Please see [our book](https://gavofyork.gitbooks.io/turboethereum/content/index.html) for installation instructions, tutorials and reference material on TurboEthereum and the WebThree suite of tools.
 
