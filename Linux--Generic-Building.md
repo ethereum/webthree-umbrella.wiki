@@ -1,5 +1,5 @@
 # Building
-you can build cpp-ethereum using umbrella project or by cloning modules separately
+You can build cpp-ethereum using umbrella project or by cloning modules separately. Note the default branch when cloning modules is develop
 
 ## Building using umbrella project
 
