@@ -6,6 +6,7 @@ you can build cpp-ethereum using umbrella project or by cloning modules separate
 ```bash
 git clone --recursive https://github.com/ethereum/webthree-umbrella
 cd webthree-umbrella
+git checkout release
 mkdir build
 cd build
 cmake ..
@@ -22,6 +23,7 @@ Instead of using the umbrella project one can also build each module and its dep
 
 ```bash
 git clone https://github.com/ethereum/webthree-helpers
+git checkout release
 ```
 
 ####2. Clone/update the repos for the project you want to build
@@ -47,7 +49,7 @@ Valid project values are:
 Finally issue this command to build solidity and its dependencies.
 
 ```bash
-webthree-helpers/scripts/ethbuild.sh --no-git --cores 16 --project solidity
+webthree-helpers/scripts/ethbuild.sh --no-git --cores $(nproc) --project solidity
 ```
 
 As with above you can replace solidity for any project.
@@ -57,7 +59,7 @@ The value of `--cores` is the number of cores the underlying builder program wil
 You can append any extra arguments to the end of the `ethbuild.sh` script and they will be simply forwarded to the cmake configure phase. So if say, you wanted to build without openCL and LLVM dependencies you would change the above command to
 
 ```bash
-webthree-helpers/scripts/ethbuild.sh --no-git --cores 16 --project solidity -DEVMJIT=0 -DETHASHCL=0
+webthree-helpers/scripts/ethbuild.sh --no-git --cores $(nproc) --project solidity -DEVMJIT=0 -DETHASHCL=0
 ```
 
 #### Miscellaneous info about the helper scripts
@@ -72,7 +74,9 @@ If you plan to use those scripts often I would advise copying them into some kin
 ```bash
 # build third party libraries
 git clone https://github.com/ethereum/webthree-helpers
-cd webthree-helpers/utils
+cd webthree-helpers
+git checkout release
+cd utils
 mkdir build
 cd build
 cmake ..
@@ -82,6 +86,7 @@ cd ../../..
 # build libweb3core
 git clone https://github.com/ethereum/libweb3core
 cd libweb3core
+git checkout release
 mkdir build
 cd build
 cmake ..
@@ -91,6 +96,7 @@ cd ../..
 # build libethereum
 git clone https://github.com/ethereum/libethereum
 cd libethereum
+git checkout release
 mkdir build
 cd build
 cmake ..
@@ -100,6 +106,7 @@ cd ../..
 # build solidity
 git clone https://github.com/ethereum/solidity
 cd solidity
+git checkout release
 mkdir build
 cd build
 cmake ..
@@ -108,10 +115,13 @@ cd ../..
 
 # clone web3.js
 git clone https://github.com/ethereum/web3.js
+cd web3.js
+git checkout release
 
 # build webthree
 git clone https://github.com/ethereum/webthree
 cd webthree
+git checkout release
 mkdir build
 cd build
 cmake ..
@@ -121,6 +131,7 @@ cd ../..
 # build mix
 git clone https://github.com/ethereum/mix
 cd mix
+git checkout release
 mkdir build
 cd build
 cmake ..
@@ -130,6 +141,7 @@ cd ../..
 # build alethzero && alethone
 git clone https://github.com/ethereum/alethzero
 cd alethzero
+git checkout release
 mkdir build
 cd build
 cmake ..
@@ -144,7 +156,7 @@ To enable support for the common Ethereum unit tests (CEUT), clone the tests rep
 ```
 git clone https://github.com/ethereum/tests
 cd tests
-git checkout develop
+git checkout release
 cd ..
 ```
 
