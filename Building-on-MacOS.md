@@ -36,7 +36,8 @@ Using homebrew:
 
     brew install boost --c++11 # this takes a while
     brew install boost-python --c++11 # optional, for serpent support
-    brew install cmake qt5 cryptopp miniupnpc leveldb gmp libmicrohttpd libjson-rpc-cpp
+    brew install --with-d-bus --with-docs qt5
+    brew install cmake cryptopp miniupnpc leveldb gmp libmicrohttpd libjson-rpc-cpp
     brew install homebrew/versions/v8-315
     brew install llvm --HEAD --with-clang
 
