@@ -117,6 +117,7 @@ cd ../..
 git clone https://github.com/ethereum/web3.js
 cd web3.js
 git checkout release
+cd ..
 
 # build webthree
 git clone https://github.com/ethereum/webthree
