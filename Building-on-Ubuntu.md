@@ -25,7 +25,7 @@ sudo apt-get -y install software-properties-common
 wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key | sudo apt-key add -
 ```
 
-Depending on your Ubuntu version add the right llvm-toolchain source:
+Depending on your Ubuntu version add the right [llvm-toolchain](http://llvm.org/apt/) source:
 
 14.04:
 ```
