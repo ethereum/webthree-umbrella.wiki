@@ -32,7 +32,7 @@ git checkout release
 Then issue this command if you want to say, get solidity and its dependencies:
 
 ```bash
-webthree-helpers/scripts/ethupdate.sh --no-push --simple-pull --project solidity
+scripts/ethupdate.sh --no-push --simple-pull --project solidity
 ```
 
 Valid project values are:
@@ -50,7 +50,7 @@ Valid project values are:
 Finally issue this command to build solidity and its dependencies.
 
 ```bash
-webthree-helpers/scripts/ethbuild.sh --no-git --cores $(nproc) --project solidity
+scripts/ethbuild.sh --no-git --cores $(nproc) --project solidity
 ```
 
 As with above you can replace solidity for any project.
@@ -60,7 +60,7 @@ The value of `--cores` is the number of cores the underlying builder program wil
 You can append any extra arguments to the end of the `ethbuild.sh` script and they will be simply forwarded to the cmake configure phase. So if say, you wanted to build without openCL and LLVM dependencies you would change the above command to
 
 ```bash
-webthree-helpers/scripts/ethbuild.sh --no-git --cores $(nproc) --project solidity -DEVMJIT=0 -DETHASHCL=0
+scripts/ethbuild.sh --no-git --cores $(nproc) --project solidity -DEVMJIT=0 -DETHASHCL=0
 ```
 
 #### Miscellaneous info about the helper scripts
