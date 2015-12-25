@@ -23,6 +23,7 @@ Instead of using the umbrella project one can also build each module and its dep
 
 ```bash
 git clone https://github.com/ethereum/webthree-helpers
+cd webthree-helpers
 git checkout release
 ```
 
