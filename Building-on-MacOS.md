@@ -26,7 +26,7 @@ For options and patches, see: https://github.com/ethereum/homebrew-ethereum
 THE PROCESS DESCRIBED HERE MIGHT BE OUTDATED. PLEASE REMOVE THIS HEADER IF IT WORKS FOR YOU.
 
 ### Prerequisites
-* Latest Xcode on Mavericks (at least Xcode 5.1+).
+* Latest Xcode from App Store
 * Homebrew package manager  http://brew.sh *or* MacPorts package manager  http://macports.org
 * XQuartz  http://xquartz.macosforge.org/landing/
 
