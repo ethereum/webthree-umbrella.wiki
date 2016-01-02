@@ -48,9 +48,8 @@ Or, using MacPorts:
     (probably missing libmicrohttpd and libjson-rpc-cpp)
 
 ### Clone source repo and create build folder
-    git clone https://github.com/ethereum/webthree-umbrella.git
+    git clone --recursive https://github.com/ethereum/webthree-umbrella.git
     cd webthree-umbrella
-    git submodule update --init --recursive
     mkdir -p build # create build folder ('build' ignored by git)
 
 ### Compile 
