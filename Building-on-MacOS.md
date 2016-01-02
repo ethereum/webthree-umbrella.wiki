@@ -52,7 +52,7 @@ Or, using MacPorts:
     cd webthree-umbrella
     mkdir -p build # create build folder ('build' ignored by git)
 
-### Compile 
+### EITHER generate makefile and compile on command-line
     cd build
     LLVM_DIR=/usr/local/Cellar/llvm/HEAD/share/llvm/cmake cmake ..
     # or, if using MacPorts, just cmake ..
@@ -61,7 +61,8 @@ Or, using MacPorts:
 
 This will also install the cli tool and libs into /usr/local.
 
-### XCode Instructions
+### OR generate XCode project and build in the IDE
+
 From the project root:
 ```
 mkdir build_xc
