@@ -52,7 +52,7 @@ Or, using MacPorts:
     cd webthree-umbrella
     mkdir -p build # create build folder ('build' ignored by git)
 
-### EITHER generate makefile and compile on command-line
+### EITHER generate makefile and build on command-line
     cd build
     LLVM_DIR=/usr/local/Cellar/llvm/HEAD/share/llvm/cmake cmake ..
     # or, if using MacPorts, just cmake ..
