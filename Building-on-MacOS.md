@@ -27,8 +27,11 @@ THE PROCESS DESCRIBED HERE MIGHT BE OUTDATED. PLEASE REMOVE THIS HEADER IF IT WO
 
 ### Prerequisites
 * Latest Xcode from App Store
-* Homebrew package manager  http://brew.sh *or* MacPorts package manager  http://macports.org
-* XQuartz  http://xquartz.macosforge.org/landing/
+* One of these package managers (your choice)
+    * Homebrew package manager (http://brew.sh)
+    * MacPorts package manager (http://macports.org)
+* If you are building GUI applications
+    * XQuartz X11 Window system (http://xquartz.macosforge.org/landing/)
 
 ### Install dependencies
 
