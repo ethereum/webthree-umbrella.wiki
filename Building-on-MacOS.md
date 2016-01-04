@@ -1,4 +1,4 @@
-* HERE BE DRAGONS!  OS X installs and builds are unreliable/broken.  See https://github.com/ethereum/webthree-umbrella/issues/107 and https://gitter.im/ethereum/cpp-ethereum on 4th Jan 2016 and thereabouts *
+**HERE BE DRAGONS!  OS X installs and builds are unreliable/broken.  See https://github.com/ethereum/webthree-umbrella/issues/107 and https://gitter.im/ethereum/cpp-ethereum on 4th Jan 2016 and thereabouts**
 
 Although Mavericks is required for compiling the app, the app has been tested to run on 10.8, 10.9 and 10.10. 
 
