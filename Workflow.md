@@ -20,7 +20,7 @@ Make sure you ask Gavin for your GtHub account to be added to the cpp-repository
 
 ### Coding Style
 
-The C++ coding style is defined [here](https://raw.githubusercontent.com/ethereum/cpp-ethereum/develop/CodingStandards.txt). It should be read thoroughly, understood and respected at all times.
+The C++ coding style is defined [here](https://raw.githubusercontent.com/ethereum/webthree-umbrella/develop/CodingStandards.txt). It should be read thoroughly, understood and respected at all times.
 
 ### No Warnings, cpp-lint
 
