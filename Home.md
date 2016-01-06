@@ -8,7 +8,7 @@ If you like the idea of developing on Ethereum, the best development platform cu
 
 * [[Building on Fedora]] (Solidity only)
 * [[Building on Ubuntu]]
-* [[Building on MacOS]]
+* [[Building on OS X]]
 * [[Building on Windows]]
 
 Please also see the community edited page on [[Compatibility Info and Build Tips]] for other distributions and operating systems. If you have anything else to add (e.g. instructions for your favourite distribution), please add to the page and make it a useful resource!
