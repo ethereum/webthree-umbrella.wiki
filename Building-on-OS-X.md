@@ -41,7 +41,6 @@ THE PROCESS DESCRIBED HERE MIGHT BE OUTDATED. PLEASE REMOVE THIS HEADER IF IT WO
 
 Using homebrew:
 
-    git checkout 29509ca $(brew --prefix)/Library/Formula/cryptopp.rb
     brew install boost --c++11 # this takes a while
     brew install boost-python --c++11 # optional, for serpent support
     brew install --with-d-bus --with-docs qt5
