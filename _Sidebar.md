@@ -8,7 +8,7 @@
 
 ### Building
 * [[Building on Linux]]
-* [[Building on MacOS]]
+* [[Building on OS X]]
 * [[Building on Windows]]
 * [[Compatibility Info and Build Tips]]
 
