@@ -8,7 +8,7 @@ Earlier versions of these instructions included details for both [Homebrew](http
 
 These instructions **might** work for older OS X versions, but for best results use [OS X El Capital (10.11)](https://en.wikipedia.org/wiki/OS_X_El_Capitan).
 
-## Build with Homebrew
+# Build with Homebrew
 
 Even though it is correctly marked as a dependency, before we install `cpp-ethereum` we have to fix a bug in the qt5 build (see https://bugreports.qt.io/browse/QTBUG-50155). First, install `qt5` with
 
@@ -41,9 +41,9 @@ Then `open /Applications/AlethZero.app`, `eth` (CLI) or `neth` (ncurses interfac
 
 Here is the [Homebrew Formula](https://github.com/ethereum/homebrew-ethereum/blob/master/cpp-ethereum.rb) which details all the supported command-line options.
 
-## Manual Build
+# Manual Build
 
-THE PROCESS DESCRIBED HERE MIGHT BE OUTDATED. PLEASE REMOVE THIS HEADER IF IT WORKS FOR YOU.
+Homebrew just wraps up the manual build process for the latest version of **webthree-umbrella** into a simpler command-line process.   If you want to run the steps yourself, here's how to do it.
 
 ### Prerequisites
 * Install [xcode](https://developer.apple.com/xcode/download/)
