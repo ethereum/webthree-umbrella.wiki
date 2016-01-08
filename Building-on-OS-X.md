@@ -35,7 +35,7 @@ Add the `--with-gui` option to also build AlethZero and the Mix IDE.
 
 Then `open /Applications/AlethZero.app`, `eth` (CLI) or `neth` (ncurses interface)
 
-For options and patches, see: https://github.com/ethereum/homebrew-ethereum
+Here is the [Homebrew Formula](https://github.com/ethereum/homebrew-ethereum/blob/master/cpp-ethereum.rb) which details all the supported command-line options.
 
 ## Manual Build
 
