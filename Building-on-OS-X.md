@@ -10,7 +10,7 @@ These instructions **might** work for older OS X versions, but for best results 
 
 # Build with Homebrew
 
-** NOTE:  You will need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) for GUI builds.**
+NOTE:  You **will** need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) for GUI builds before doing any of the other steps.   Thanks to (@area)[https://github.com/area] for finding this.
 
 For the stable branch:
 ```
