@@ -46,13 +46,11 @@ Here is the [Homebrew Formula](https://github.com/ethereum/homebrew-ethereum/blo
 THE PROCESS DESCRIBED HERE MIGHT BE OUTDATED. PLEASE REMOVE THIS HEADER IF IT WORKS FOR YOU.
 
 ### Prerequisites
-* Install [the latest version of xcode](https://developer.apple.com/xcode/download/)
+* Install [xcode](https://developer.apple.com/xcode/download/)
 * Install [Homebrew](http://brew.sh) package manager.
 * Install [XQuartz](http://xquartz.macosforge.org/landing/) X11 Window system if you want to build the GUI apps
 
 ### Install dependencies
-
-Using homebrew:
 
     brew install boost --c++11 # this takes a while
     brew install boost-python --c++11 # optional, for serpent support
@@ -61,21 +59,15 @@ Using homebrew:
     brew install homebrew/versions/v8-315
     brew install llvm --HEAD --with-clang
 
-Or, using MacPorts:
-
-    port install boost +universal # this takes a while
-    port install cmake qt5 libcryptopp miniupnpc leveldb gmp rocksdb v8
-    (probably missing libmicrohttpd and libjson-rpc-cpp)
-
 ### Clone source repo and create build folder
     git clone --recursive https://github.com/ethereum/webthree-umbrella.git
     cd webthree-umbrella
     mkdir -p build # create build folder ('build' ignored by git)
 
 ### EITHER generate makefile and build on command-line
+
     cd build
     LLVM_DIR=/usr/local/Cellar/llvm/HEAD/share/llvm/cmake cmake ..
-    # or, if using MacPorts, just cmake ..
     make -j6
     make install
 
@@ -89,7 +81,7 @@ mkdir build_xc
 cd build_xc
 cmake -G Xcode ..
 ```
-This will generate an xcode project file along with some configs for you: ethereum.xcodeproj . Open this file in XCode and you should be able to build the project
+This will generate an xcode project file along with some configs for you: **ethereum.xcodeproj**. Open this file in XCode and you should be able to build the project
 
 ## Troubleshooting
 
