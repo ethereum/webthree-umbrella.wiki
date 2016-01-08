@@ -1,10 +1,12 @@
-## Here be dragons!
+## HERE BE DRAGONS!
 
-The OS X build **will** break periodically.   It is impossible for us to avoid breaks because [both Homebrew and MacPorts are fundamentally unstable](https://github.com/ethereum/webthree-umbrella/issues/118).  If you hit build breaks for OS X please look through the [Github issues](https://github.com/ethereum/webthree-umbrella/issues) to see if that issue has already been raised.  Create a new issue if you need.   Alert [C++ gitter channel](https://gitter.im/ethereum/cpp-ethereum) and we can try to get it resolved together.
+The OS X build **will** break periodically.
 
-Bob Summerwill (http://github.com/bobsummerwill) is working through these build issues on his own time.  If you can help, please do.   We can coordinate on http://gitter.im/ethereum/cpp-ethereum.
+It is impossible for us to avoid breaks because [both Homebrew and MacPorts are fundamentally unstable](https://github.com/ethereum/webthree-umbrella/issues/118).  If you hit build breaks for OS X please look through the [Github issues](https://github.com/ethereum/webthree-umbrella/issues), and comment on an existing issue if one exists, or create a new issue if you are experiencing something new.  Please alert [C++ gitter channel](https://gitter.im/ethereum/cpp-ethereum) and we can try to get these issues resolved together.
 
-Although Mavericks is required for compiling the app, the app has been tested to run on 10.8, 10.9 and 10.10. 
+Earlier versions of these instructions included details for both Homebrew and MacPorts, but given the minimal level of resourcing available to the ETHDEV C++ team, most of the work on OS X build maintenance is already volunteer work, so supporting two different packaging systems makes no sense.   We will try to keep the Homebrew build working.   If you use MacPorts then you are on your own.
+
+These instructions **might** work for older OS X versions, but for best results use [OS X El Capital (10.11)](https://en.wikipedia.org/wiki/OS_X_El_Capitan).
 
 ## Build with Homebrew
 
