@@ -10,37 +10,33 @@ These instructions **might** work for older OS X versions, but for best results 
 
 # Build with Homebrew
 
-NOTE:  You **will** need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) for GUI builds before doing any of the other steps.   Thanks to [@area](https://github.com/area) for finding this.
+NOTE:  You **will** need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing any of the other steps if you plan to build the GUI apps.   Thanks to [@area](https://github.com/area) for finding this.
 
-For the stable branch:
 ```
 brew tap ethereum/ethereum
 brew install cpp-ethereum
 brew linkapps cpp-ethereum
 ```
 
-For the development branch:
-```
-brew reinstall cpp-ethereum --devel
-brew linkapps cpp-ethereum
-```
-
-Add the `--with-gui` option to also build AlethZero and the Mix IDE.
+Or do `brew install cpp-ethereum --with-gui` if you want to build **AlethZero** and the **Mix** IDE too.
 
 Then `open /Applications/AlethZero.app`, `eth` (CLI) or `neth` (ncurses interface)
 
 Here is the [Homebrew Formula](https://github.com/ethereum/homebrew-ethereum/blob/master/cpp-ethereum.rb) which details all the supported command-line options.
 
-# Manual Build
+# Build from source manually
 
 Homebrew just wraps up the manual build process for the latest version of **webthree-umbrella** into a simpler command-line process.   If you want to run the steps yourself, here's how to do it.
 
 ### Prerequisites
+
 * Install [xcode](https://developer.apple.com/xcode/download/)
 * Install [Homebrew](http://brew.sh) package manager.
 * Install [XQuartz](http://xquartz.macosforge.org/landing/) X11 Window system if you want to build the GUI apps
 
 ### Install dependencies
+
+NOTE:  You **will** need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing any of the other steps if you plan to build the GUI apps.   Thanks to [@area](https://github.com/area) for finding this.
 
     brew install boost --c++11 # this takes a while
     brew install boost-python --c++11 # optional, for serpent support
