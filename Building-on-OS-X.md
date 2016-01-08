@@ -46,12 +46,9 @@ Here is the [Homebrew Formula](https://github.com/ethereum/homebrew-ethereum/blo
 THE PROCESS DESCRIBED HERE MIGHT BE OUTDATED. PLEASE REMOVE THIS HEADER IF IT WORKS FOR YOU.
 
 ### Prerequisites
-* Latest Xcode from App Store
-* One of these package managers (your choice)
-    * Homebrew package manager (http://brew.sh)
-    * MacPorts package manager (http://macports.org)
-* If you are building GUI applications
-    * XQuartz X11 Window system (http://xquartz.macosforge.org/landing/)
+* Install [the latest version of xcode](https://developer.apple.com/xcode/download/)
+* Install [Homebrew](http://brew.sh) package manager.
+* Install [XQuartz](http://xquartz.macosforge.org/landing/) X11 Window system if you want to build the GUI apps
 
 ### Install dependencies
 
