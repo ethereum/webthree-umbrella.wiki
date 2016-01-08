@@ -74,18 +74,8 @@ This will generate an xcode project file along with some configs for you: **ethe
 
 ## Troubleshooting
 
-Linking errors can usually be resolved by ensuring correct paths:
-
-    export LIBRARY_PATH=/opt/local/lib # this is MacPorts's default
-
-Make sure your `macdeployqt` can be found. Ethereum expects it to be in `/usr/local/opt/qt5/bin/macdeployqt` so symlink it if it's not:
-
-    ln -s `which macdeployqt` /usr/local/opt/qt5/bin/macdeployqt
-
 If you get something like this ...
 
     "non-virtual thunk to CryptoPP::Rijndael::Dec::AdvancedProcessBlocks
 
 ... then you'll need to [use this workaround](https://github.com/ethereum/webthree-helpers/pull/81#issuecomment-169644175).
-
-If you're not planning to develop, make sure you are building from the master branch, not from develop or any others.  These branches can often be broken or have other requirements.
