@@ -10,19 +10,9 @@ These instructions **might** work for older OS X versions, but for best results 
 
 # Build with Homebrew
 
-Even though it is correctly marked as a dependency, before we install `cpp-ethereum` we have to fix a bug in the qt5 build (see https://bugreports.qt.io/browse/QTBUG-50155). First, install `qt5` with
+** NOTE:  You will need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) for GUI builds.**
 
-    brew install --with-d-bus --with-docs qt5
-
-Add the `--verbose` tag if you don't like staring at terminals working away with no output. Then, to fix the bug:
-
-```
-cd /usr/local/Cellar/qt5/5.5.1_2/Frameworks/QtWebEngineCore.framework/Versions/5/Helpers
-chmod 744 ./QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess
-/usr/local/Cellar/qt5/5.5.1_2/bin/macdeployqt QtWebEngineProcess.app -executable=./QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess
-```
-
-After that, the tap can be used as normal. For the stable branch:
+For the stable branch:
 ```
 brew tap ethereum/ethereum
 brew install cpp-ethereum
