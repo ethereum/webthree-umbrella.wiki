@@ -42,11 +42,8 @@ Homebrew just wraps up the manual build process for the latest version of **webt
 
 ### Install dependencies
 
-NOTE:  You **will** need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing any of the other steps if you plan to build the GUI apps.   Thanks to [@area](https://github.com/area) for finding this.
-
     brew install boost --c++11 # this takes a while
     brew install boost-python --c++11 # optional, for serpent support
-    brew install --with-d-bus --with-docs qt5
     brew install cmake cryptopp miniupnpc leveldb gmp jsoncpp libmicrohttpd libjson-rpc-cpp
     brew install homebrew/versions/v8-315
     brew install llvm --HEAD --with-clang
