@@ -1,4 +1,6 @@
-**HERE BE DRAGONS!  OS X installs and builds are unreliable/broken.  See https://github.com/ethereum/webthree-umbrella/issues/107 and https://gitter.im/ethereum/cpp-ethereum on 4th Jan 2016 and thereabouts**
+## Here be dragons!
+
+The OS X build **will** break periodically.   It is impossible for us to avoid breaks because [both Homebrew and MacPorts are fundamentally unstable](https://github.com/ethereum/webthree-umbrella/issues/118).  If you hit build breaks for OS X please look through the [Github issues](https://github.com/ethereum/webthree-umbrella/issues) to see if that issue has already been raised.  Create a new issue if you need.   Alert [C++ gitter channel](https://gitter.im/ethereum/cpp-ethereum) and we can try to get it resolved together.
 
 Bob Summerwill (http://github.com/bobsummerwill) is working through these build issues on his own time.  If you can help, please do.   We can coordinate on http://gitter.im/ethereum/cpp-ethereum.
 
