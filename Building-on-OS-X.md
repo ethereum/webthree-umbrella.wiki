@@ -12,6 +12,8 @@ These instructions **might** work for older OS X versions, but for best results 
 
 NOTE:  You **will** need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing any of the other steps if you plan to build the GUI apps.   Thanks to [@area](https://github.com/area) for finding this.
 
+And then, to install ...
+
 ```
 brew tap ethereum/ethereum
 brew install cpp-ethereum
