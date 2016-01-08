@@ -8,9 +8,14 @@ Earlier versions of these instructions included details for both [Homebrew](http
 
 These instructions **might** work for older OS X versions, but for best results use [OS X El Capital (10.11)](https://en.wikipedia.org/wiki/OS_X_El_Capitan).
 
-# Build with Homebrew
+# Before doing anything else
 
-NOTE:  You **will** need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing any of the other steps if you plan to build the GUI apps.   Thanks to [@area](https://github.com/area) for finding this.
+All OS X builds require you to install the [Homebrew](http://brew.sh) package manager.
+
+If you are planning to build the GUI apps then you **will** need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing any anything else.   Thanks to [@area](https://github.com/area) for finding this.
+
+
+# Build with Homebrew
 
 And then, to install ...
 
@@ -33,7 +38,6 @@ Homebrew just wraps up the manual build process for the latest version of **webt
 ### Prerequisites
 
 * Install [xcode](https://developer.apple.com/xcode/download/)
-* Install [Homebrew](http://brew.sh) package manager.
 * Install [XQuartz](http://xquartz.macosforge.org/landing/) X11 Window system if you want to build the GUI apps
 
 ### Install dependencies
