@@ -29,7 +29,7 @@ git checkout 29509ca6 /usr/local/Library/Formula/cryptopp.rb
 brew install cryptopp
 ```
 
-# Build with Homebrew
+# Installing with Homebrew
 
 And then, to install ...
 
@@ -45,7 +45,7 @@ Then `open /Applications/AlethZero.app`, `eth` (CLI) or `neth` (ncurses interfac
 
 Here is the [Homebrew Formula](https://github.com/ethereum/homebrew-ethereum/blob/master/cpp-ethereum.rb) which details all the supported command-line options.
 
-# Build from source manually
+# Building from Source
 
 Homebrew just wraps up the manual build process for the latest version of **webthree-umbrella** into a simpler command-line process.   If you want to run the steps yourself, here's how to do it.
 
