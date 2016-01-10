@@ -2,7 +2,7 @@ Even though it is correctly marked as a dependency, before we install `cpp-ether
 
     brew install --with-d-bus --with-docs qt5
 
-Add the `--verbose` tag if you don't like staring at terminals working away with no output. Then, to fix the bug:
+Add the `--verbose` tag if you don't like staring at terminals working away with no output.   This might take *4 hours or so*, based on our experience.  Then, to fix the bug:
 
 ```
 cd /usr/local/Cellar/qt5/5.5.1_2/Frameworks/QtWebEngineCore.framework/Versions/5/Helpers
