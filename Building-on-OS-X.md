@@ -62,14 +62,14 @@ Homebrew just wraps up the manual build process for the latest version of **webt
     brew install homebrew/versions/v8-315
     brew install llvm --HEAD --with-clang
 
-### Clone source repo and create build folder
+### Clone source code repository, including sub-modules
 
     git clone --recursive https://github.com/ethereum/webthree-umbrella.git
     cd webthree-umbrella
-    mkdir build
 
 ### EITHER generate makefile and build on command-line
 
+    mkdir build
     cd build
     LLVM_DIR=/usr/local/Cellar/llvm/HEAD/share/llvm/cmake cmake ..
     make -j6
