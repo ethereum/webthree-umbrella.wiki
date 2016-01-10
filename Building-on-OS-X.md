@@ -66,7 +66,7 @@ Homebrew just wraps up the manual build process for the latest version of **webt
 
     git clone --recursive https://github.com/ethereum/webthree-umbrella.git
     cd webthree-umbrella
-    mkdir -p build # create build folder ('build' ignored by git)
+    mkdir -p build
 
 ### EITHER generate makefile and build on command-line
 
