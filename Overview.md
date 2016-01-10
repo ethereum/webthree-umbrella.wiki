@@ -44,7 +44,7 @@ The core executable projects we have are:
 
 A number of additional executables also exist for testing and development:
 
-- **solc*  The solidity command line compiler
+- **solc**  The solidity command line compiler
 - **lllc** The LLL command-line compiler.
 - **sc** The Serpent command-line compiler.
 
