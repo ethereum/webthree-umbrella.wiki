@@ -14,7 +14,7 @@ All OS X builds require you to install the [Homebrew](http://brew.sh) package ma
 
 ### With GUI
 
-If you are planning to build the GUI apps then you **will** need to use this [workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing any anything else. Thanks to [@area](https://github.com/area) for finding this.
+If you are planning to build the GUI apps then you **will** need to use [this workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing any anything else. Thanks to [@area](https://github.com/area) for finding this.
 
 ### CryptoPP 5.6.2
 
