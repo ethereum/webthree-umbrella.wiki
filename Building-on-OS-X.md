@@ -91,8 +91,5 @@ This will generate an xcode project file along with some configs for you: **ethe
 
 ## Troubleshooting
 
-If you get something like this ...
-
-    "non-virtual thunk to CryptoPP::Rijndael::Dec::AdvancedProcessBlocks
-
-... then you'll need to [use this workaround](https://github.com/ethereum/webthree-helpers/pull/81#issuecomment-169644175).
+* Build error "non-virtual thunk to CryptoPP::Rijndael::Dec::AdvancedProcessBlocks" - CryptoPP 5.6.3
+* Build or runtime errors, complaining about missing [libmicrohttpd.10.dylib](https://github.com/ethereum/webthree-umbrella/wiki/homebrew-47806-workaround)
