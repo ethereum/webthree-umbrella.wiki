@@ -31,7 +31,7 @@ brew install cryptopp
 
 # Installing with Homebrew
 
-And then, to install ...
+And then, to install the Ethereum C++ components ...
 
 ```
 brew tap ethereum/ethereum
