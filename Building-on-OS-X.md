@@ -16,19 +16,6 @@ All OS X builds require you to install the [Homebrew](http://brew.sh) package ma
 
 If you are planning to build the GUI apps then you **will** need to use [this workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing any anything else. Thanks to [@area](https://github.com/area) for finding this.
 
-### CryptoPP 5.6.2
-
-You will need to be using CryptoPP 5.6.2. To determine your current version run `brew info cryptopp`. If your version does not match 5.6.2 run : 
-
-```
-cd /usr/local/Library
-brew unlink cryptopp
-brew uninstall cryptopp
-brew cleanup
-git checkout 29509ca6 /usr/local/Library/Formula/cryptopp.rb
-brew install cryptopp
-```
-
 # Installing with Homebrew
 
 And then, to install the Ethereum C++ components ...
