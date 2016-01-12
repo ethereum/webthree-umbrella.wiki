@@ -78,5 +78,5 @@ This will generate an xcode project file along with some configs for you: **ethe
 
 ## Troubleshooting
 
-* Build error "non-virtual thunk to CryptoPP::Rijndael::Dec::AdvancedProcessBlocks" - We suffered some pain through the Crypto 5.6.2 -> 5.6.3 transition, and the issues may linger for some people.
+* Build error "non-virtual thunk to CryptoPP::Rijndael::Dec::AdvancedProcessBlocks" - this is due to a [bad bottle for CryptoPP 5.6.3](https://github.com/ethereum/webthree-umbrella/wiki/CryptoPP-5.6.3-workaround)
 * Build or runtime errors, complaining about missing [libmicrohttpd.10.dylib](https://github.com/ethereum/webthree-umbrella/wiki/homebrew-47806-workaround)
