@@ -10,7 +10,7 @@ These instructions **might** work for older OS X versions, but for best results 
 
 # Before doing anything else ...
 
-All OS X builds require you to install the [Homebrew](http://brew.sh) package manager.  Aside - Here's how to [uninstall Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-homebrew), if you ever want to start again from scratch.
+All OS X builds require you to install the [Homebrew](http://brew.sh) package manager.  Here's how to [uninstall Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-homebrew), if you ever want to start again from scratch.
 
 WORKAROUND#1 - You **will** need [this CryptoPP workaround](https://github.com/ethereum/webthree-umbrella/wiki/CryptoPP-5.6.3-workaround) for all builds.
 
