@@ -26,7 +26,7 @@ brew linkapps cpp-ethereum
 
 Or do `brew install cpp-ethereum --with-gui` if you want to build [AlethZero](https://github.com/ethereum/alethzero) and the [Mix IDE](https://github.com/ethereum/wiki/wiki/Mix:-The-DApp-IDE) too.
 
-Then `open /Applications/AlethZero.app`, `eth` (CLI) or `neth` (ncurses interface)
+Then `open /Applications/AlethZero.app`, `open /Applications/AlethOne.app`, `eth` (CLI) or `neth` (ncurses interface)
 
 Here is the [Homebrew Formula](https://github.com/ethereum/homebrew-ethereum/blob/master/cpp-ethereum.rb) which details all the supported command-line options.
 
