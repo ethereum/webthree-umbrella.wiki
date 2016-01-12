@@ -46,8 +46,8 @@ Homebrew just wraps up the manual build process for the latest version of **webt
 
 ### Install dependencies
 
-    brew install boost --c++11 # this takes a while
-    brew install boost-python --c++11 # optional, for serpent support
+    brew install boost --c++11
+    brew install boost-python --c++11
     brew install cmake cryptopp miniupnpc leveldb gmp jsoncpp libmicrohttpd libjson-rpc-cpp
     brew install homebrew/versions/v8-315
     brew install llvm --HEAD --with-clang
