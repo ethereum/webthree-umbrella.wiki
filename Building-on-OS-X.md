@@ -10,12 +10,12 @@ These instructions **might** work for older OS X versions, but for best results 
 
 All OS X builds require you to install the [Homebrew](http://brew.sh) package manager.  Here's how to [uninstall Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-homebrew), if you ever want to start again from scratch.
 
-WORKAROUND#0 - If you already have Homebrew installed, you **will need to** refresh your setup:
+WORKAROUND#0 - If you already have Homebrew installed, you **will probably need to** refresh your setup:
 
     brew update
     brew upgrade
 
-WORKAROUND#1 - You **will** need [this CryptoPP workaround](https://github.com/ethereum/webthree-umbrella/wiki/CryptoPP-5.6.3-workaround) for all builds.
+WORKAROUND#1 - You **will need** [this CryptoPP workaround](https://github.com/ethereum/webthree-umbrella/wiki/CryptoPP-5.6.3-workaround) for all builds.
 
 WORKAROUND#2 - If you are planning to build the GUI apps then you **will also** need to use [this Qt workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing anything else. Thanks to [@area](https://github.com/area) for finding this.
 
