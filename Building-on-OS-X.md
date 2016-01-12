@@ -2,7 +2,7 @@
 
 The OS X builds **will** break periodically.
 
-It is impossible for us to avoid breaks because [both Homebrew and MacPorts are fundamentally unstable](https://github.com/ethereum/webthree-umbrella/issues/118) (they do not support pinning a version).  If you hit build breaks for OS X please look through the [Github issues](https://github.com/ethereum/webthree-umbrella/issues), and comment on an existing issue if one exists, or create a new issue if you are experiencing something new.  Please alert [C++ gitter channel](https://gitter.im/ethereum/cpp-ethereum) and we can try to get these issues resolved together.
+It is impossible for us to avoid breaks because [both Homebrew and MacPorts are fundamentally unstable](https://github.com/ethereum/webthree-umbrella/issues/118) (they do not natively support installing specific package versions).  If you hit build breaks for OS X please look through the [Github issues](https://github.com/ethereum/webthree-umbrella/issues), and comment on an existing issue if one exists, or create a new issue if you are experiencing something new.  Please alert [C++ gitter channel](https://gitter.im/ethereum/cpp-ethereum) and we can try to get these issues resolved together.
 
 Earlier versions of these instructions included details for both [Homebrew](http://brew.sh/) and [MacPorts](https://www.macports.org/), but given the minimal level of resourcing available to the ETHDEV C++ team, most of the work on OS X build maintenance is already volunteer work, so supporting two different packaging systems makes no sense.  As a community, let's try to keep the Homebrew build working.   If you use MacPorts then you are on your own.
 
