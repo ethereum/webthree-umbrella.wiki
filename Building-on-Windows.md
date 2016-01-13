@@ -69,3 +69,4 @@ After setting up the dependencies and running your first successful build, unles
 3. Re-run steps 2 & 3.
 
 #### Troubleshooting
+- Avast may interfere with execution of binaries. If you can't get your binaries to run just add the whole directory to exclusions (e.g. /your/path/Program Files/cpp-ethereum/*).
