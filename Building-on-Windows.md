@@ -49,6 +49,7 @@ C:\webthree-umbrella\build> cmake .. # for cmake 3.x, or ...
 C:\webthree-umbrella\build> cmake -G "Visual Studio 12 2013 Win64" .. # for cmake 3.x x64 build
 ```
 Note: In-source build (running cmake in root directory) is not currently supported.
+Note: Recommended VS version: 12.0.40629.00 Update 5
 
 #### 3. Compile with Visual Studio
 
