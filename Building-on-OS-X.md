@@ -13,9 +13,7 @@ All OS X builds require you to install the [Homebrew](http://brew.sh) package ma
     brew update
     brew upgrade
 
-WORKAROUND#1 - You **will need** [this CryptoPP workaround](https://github.com/ethereum/webthree-umbrella/wiki/CryptoPP-5.6.3-workaround) for all builds.
-
-WORKAROUND#2 - If you are planning to build the GUI apps then you **will also** need to use [this Qt workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) **before** doing anything else. Thanks to [@area](https://github.com/area) for finding this.
+If you are planning to build the GUI apps then you **will need** to use [this Qt workaround](https://github.com/ethereum/webthree-umbrella/wiki/QTBUG-50155-workaround) before doing anything else. Thanks to [@area](https://github.com/area) for finding this.
 
 # Installing with Homebrew
 
