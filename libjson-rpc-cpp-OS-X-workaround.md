@@ -13,3 +13,10 @@ The ripples of that issue manifest like this:
     make[2]: *** [admin_utils.jsonstub] Error 1
     make[1]: *** [webthree/libweb3jsonrpc/CMakeFiles/admin_utils.jsonstub.dir/all] Error 2
     make[1]: *** Waiting for unfinished jobs....
+
+And the workaround / local fix is:
+
+    brew uninstall libjson-rpc-cpp
+    brew install --build-from-source libjson-rpc-cpp
+
+And then you can continue with `brew install cpp-ethereum` or whatever build process you were attempting when you came across this issue.
