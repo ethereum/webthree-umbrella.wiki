@@ -1,3 +1,6 @@
+There was previously an [issue with the bottling of libjson-rpc-cpp](https://github.com/Homebrew/homebrew/issues/45169) which was [addressed by ETHDEV](https://github.com/ethereum/homebrew-ethereum/issues/41), but which might require an update on given machines depending on when they were set up.   This is a symptom of the [nature of Homebrew](https://github.com/ethereum/webthree-umbrella/issues/118), which is intrinsically unstable.
+
+The ripples of that issue manifest like this:
 
     Scanning dependencies of target admin_utils.jsonstub
     /Applications/Xcode.app/Contents/Developer/usr/bin/make -f webthree/libweb3jsonrpc/CMakeFiles/admin_utils.jsonstub.dir/build.make webthree/libweb3jsonrpc/CMakeFiles/admin_utils.jsonstub.dir/build
