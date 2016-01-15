@@ -82,4 +82,5 @@ This will generate an xcode project file along with some configs for you: **ethe
 ## Troubleshooting
 
 * Build error "non-virtual thunk to CryptoPP::Rijndael::Dec::AdvancedProcessBlocks" - this is due to a [bad bottle for CryptoPP 5.6.3](https://github.com/ethereum/webthree-umbrella/wiki/CryptoPP-5.6.3-workaround)
+* Error renaming from "/tmp/cpp-ethereum___/libethereum/libethereum/Sentinel.h.tmp" to "/tmp/cpp-ethereum___/libethereum/libethereum/Sentinel.h": No such file or directory (or similar) - [libjson-rpc-cpp workaround](https://github.com/ethereum/webthree-umbrella/wiki/libjson-rpc-cpp-OS-X-workaround)
 * Build or runtime errors, complaining about missing [libmicrohttpd.10.dylib](https://github.com/ethereum/webthree-umbrella/wiki/homebrew-47806-workaround)
