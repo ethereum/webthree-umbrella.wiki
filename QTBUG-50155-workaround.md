@@ -1,6 +1,10 @@
 Even though it is correctly marked as a dependency, before we install `cpp-ethereum` we have to [workaround a bug in the qt5 build](https://bugreports.qt.io/browse/QTBUG-50155). First, install `qt5` with
 
+
+    brew uninstall --force qt
+    brew uninstall qt5
     brew install --with-d-bus --with-docs qt5
+    brew linkapps qt5
 
 Add the `--verbose` tag if you don't like staring at terminals working away with no output.   This might take **4 hours or so**, based on our experience.  Then, to fix the bug:
 
