@@ -3,7 +3,7 @@ Even though it is correctly marked as a dependency, before we install `cpp-ether
 
     brew uninstall --force qt
     brew uninstall qt5
-    brew install --with-d-bus --with-docs qt5
+    brew install --with-d-bus qt5
     brew linkapps qt5
 
 Add the `--verbose` tag if you don't like staring at terminals working away with no output.   This might take **4 hours or so**, based on our experience.  Then, to fix the bug:
