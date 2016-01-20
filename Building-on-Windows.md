@@ -3,6 +3,7 @@
 ### Initial configuration
 
 Ensure you have installed:
+- Windows 7 or 8 x64. x86 not supported. Windows 10 not supported yet
 - [7-Zip](http://www.7-zip.org/download.html) - Ensure that 7z.exe has been added to the PATH.
 - [Git for Windows 1.9.0+](http://msysgit.github.io/) - This for retrieving source from Github.
 - [CMake 3.0+](http://www.cmake.org/download/) - The cross-platform, open-source make system.
@@ -19,7 +20,7 @@ C:\> git clone --recursive https://github.com/ethereum/webthree-umbrella.git
 
 or alternatively if you don't want to go with the umbrella project follow the part of the [linux guide](https://github.com/ethereum/webthree-umbrella/wiki/Linux--Generic-Building) that shows how to get the separate repositores.
 
-### Retrieve dependecies
+### Retrieve dependencies
 Execute the following commands within a command shell in the webthree-helpers directory to download all dependencies:
 
 #### 1. Getting dependencies
@@ -50,15 +51,15 @@ C:\webthree-umbrella\build> cmake -G "Visual Studio 12 2013 Win64" .. # for cmak
 ```
 Note: In-source build (running cmake in root directory) is not currently supported.
 
-Note: Recommended VS version: 12.0.40629.00 Update 5
+Note: Recommended VS version: `12.0.40629.00 Update 5`
 
 #### 3. Compile with Visual Studio
 
-double click on `ethereum.sln`, open open project and then click `Build`, or:
+double click on `cpp-ethereum.sln`, open open project and then click `Build`, or:
 
 compile from command line
 ```
-C:\webthree-umbrella\build> msbuild ethereum.sln /p:Configuration=Release
+C:\webthree-umbrella\build> msbuild cpp-ethereum.sln /p:Configuration=Release
 ```
 
 Note: The 'Debug'-configuration is also supported.
