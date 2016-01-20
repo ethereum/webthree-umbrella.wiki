@@ -3,7 +3,7 @@
 ### Initial configuration
 
 Ensure you have installed:
-- Windows 7 or 8 x64. x86 not supported. Windows 10 not supported yet
+- Windows 7 or 8 x64 - 32bit not supported. Windows 10 not supported yet.
 - [7-Zip](http://www.7-zip.org/download.html) - Ensure that 7z.exe has been added to the PATH.
 - [Git for Windows 1.9.0+](http://msysgit.github.io/) - This for retrieving source from Github.
 - [CMake 3.0+](http://www.cmake.org/download/) - The cross-platform, open-source make system.
