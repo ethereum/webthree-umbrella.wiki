@@ -80,6 +80,11 @@ If you have Qt already installed elsewhere, make sure you have version 5.5, and 
 export CMAKE_PREFIX_PATH=/opt/Qt/5.5/gcc_64
 ``` 
 
+In order to run mix after building, you may need to install extra Qt modules:
+```
+sudo apt-get -y install qml-module-qtquick-controls qml-module-qtwebengine
+```
+
 ## Build the projects
 
 Now that you have the dependencies you can follow the [[Linux  Generic Building]] guide.
