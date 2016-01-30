@@ -10,7 +10,9 @@ These instructions **might** work for older OS X versions, but for best results 
 
 # Before doing anything else ...
 
-All OS X builds require you to [install the Homebrew](http://brew.sh) package manager.  Before starting, it **always wise** to ensure that your Homebrew setup is up-to-date:
+All OS X builds require you to [install the Homebrew](http://brew.sh) package manager.
+
+Before starting, it is **always wise** to ensure that your Homebrew setup is up-to-date:
 
     brew update
     brew upgrade
