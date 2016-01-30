@@ -21,7 +21,7 @@ Here's how to [uninstall Homebrew](https://github.com/Homebrew/homebrew/blob/mas
 
 # Installing with Homebrew
 
-And then, to install the Ethereum C++ components ...
+To install the Ethereum C++ components, execute these commands:
 
 ```
 brew tap ethereum/ethereum
