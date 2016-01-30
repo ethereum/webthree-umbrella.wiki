@@ -37,7 +37,7 @@ Here is the [Homebrew Formula](https://github.com/ethereum/homebrew-ethereum/blo
 
 # Building from Source
 
-Homebrew just wraps up the manual build process for the latest version of **webthree-umbrella** into a simpler command-line process.   If you want to run the steps yourself, here's how to do it.
+Homebrew wraps up the manual build process for the latest version of **webthree-umbrella** into a simpler command-line process (and also uses a prebuilt "bottle", for Yosemite at least).   If you want to just run the build steps yourself, here's how to do it.
 
 ### Prerequisites
 
