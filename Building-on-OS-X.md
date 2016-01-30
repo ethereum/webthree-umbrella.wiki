@@ -2,7 +2,7 @@
 
 The OS X builds **will** break periodically.
 
-It is impossible for us to avoid breaks because [both Homebrew and MacPorts are "rolling release" package managers](https://github.com/ethereum/webthree-umbrella/issues/118) (which means that the ground will forever be moving underneath us unless we add all external dependencies to our tap).
+It is impossible for us to avoid breaks because [Homebrew is a "rolling release" package manager](https://github.com/ethereum/webthree-umbrella/issues/118) (which means that the ground will forever be moving underneath us unless we add all external dependencies to our tap).
 
 If you hit build breaks for OS X please look through the [Github issues](https://github.com/ethereum/webthree-umbrella/issues), and comment on an existing issue if one exists, or create a new issue if you are experiencing something new.  Please alert [C++ gitter channel](https://gitter.im/ethereum/cpp-ethereum) and we can try to get these issues resolved together.
 
