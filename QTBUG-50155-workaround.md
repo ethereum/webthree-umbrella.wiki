@@ -14,4 +14,4 @@ chmod 744 ./QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess
 /usr/local/Cellar/qt5/5.5.1_2/bin/macdeployqt QtWebEngineProcess.app -executable=./QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess
 ```
 
-See [#46](https://github.com/ethereum/homebrew-ethereum/issues/46) for more information on this issue.
+See [homebrew-ethereum#46](https://github.com/ethereum/homebrew-ethereum/issues/46) for more information on this issue.
