@@ -51,7 +51,7 @@ Homebrew wraps up the manual build process for the latest version of **webthree-
     brew install cmake cryptopp miniupnpc leveldb gmp jsoncpp libmicrohttpd libjson-rpc-cpp
     brew install homebrew/versions/v8-315
     brew install llvm --HEAD --with-clang
-    brew install --with-d-bus qt5
+    brew install qt5 --with-d-bus
 
 ### Clone source code repository, including sub-modules
 
