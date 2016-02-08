@@ -158,7 +158,7 @@ To enable support for the common Ethereum unit tests (CEUT), clone the tests rep
 ```
 git clone https://github.com/ethereum/tests
 cd tests
-git checkout release
+git checkout develop
 cd ..
 ```
 
