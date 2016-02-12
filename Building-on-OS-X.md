@@ -62,7 +62,7 @@ Homebrew wraps up the manual build process for the latest version of **webthree-
 
     mkdir build
     cd build
-    LLVM_DIR=/usr/local/Cellar/llvm/HEAD/share/llvm/cmake cmake ..
+    LLVM_DIR=/usr/local/Cellar/llvm/HEAD/lib/cmake cmake ..
     make -j6
     make install
 
