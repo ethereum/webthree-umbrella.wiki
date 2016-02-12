@@ -19,6 +19,8 @@ Before starting, it is **always wise** to ensure that your Homebrew setup is up-
 
 Here's how to [uninstall Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/FAQ.md#how-do-i-uninstall-homebrew), if you ever want to start again from scratch.  
 
+Install [XQuartz](http://xquartz.macosforge.org/landing/) X11 Window system if you want to build the GUI apps.
+
 # Installing with Homebrew
 
 To install the Ethereum C++ components, execute these commands:
@@ -42,7 +44,6 @@ Homebrew wraps up the manual build process for the latest version of **webthree-
 ### Prerequisites
 
 * Install [xcode](https://developer.apple.com/xcode/download/)
-* Install [XQuartz](http://xquartz.macosforge.org/landing/) X11 Window system if you want to build the GUI apps
 
 ### Install dependencies
 
