@@ -75,11 +75,9 @@ This will also install the cli tool and libs into /usr/local.
 
 From the project root:
 
-```
-mkdir build_xc
-cd build_xc
-cmake -G Xcode ..
-```
+    mkdir build_xc
+    cd build_xc
+    LLVM_DIR=/usr/local/Cellar/llvm/HEAD/lib/cmake cmake -G xcode ..
 
 This will generate an xcode project file along with some configs for you: **ethereum.xcodeproj**. Open this file in XCode and you should be able to build the project
 
