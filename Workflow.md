@@ -2,35 +2,32 @@
 
 To ensure a high and consistent standard of code, the C++ team employs:
 
-- a strict "no warnings" attitude;
-- strict adherence to a specific coding style;
-- cpplint adherence;
-- a strict peer-review process utilising GitHub's Pull-Request system;
-- a comprehensive unit & integration test framework;
-- [continuous integration](https://build.ethdev.com/waterfall) to ensure clean builds on all supported platforms;
+- a strict "no warnings" attitude
+- strict adherence to a specific coding style
+- a strict peer-review process utilising GitHub's Pull-Request system (no pushes to origin)
+- a comprehensive unit & integration test framework
+- continuous integration to ensure clean builds and non-failing tests on all supported platforms
 - Agile PM methods - either a SCRUM-style tracker (PT) or Kanban-style (Waffle).
 
 All C++-team members should conform to this development methodology.
 
 ### Initiation
 
-Everyone should have a GitHub account and possibly PT account. Usage of Waffle comes from signing in through the GitHub account. Communication is done mostly through Skype, though IRC will be used increasingly.
-
-Make sure you ask Gavin for your GtHub account to be added to the cpp-repository, and for the PT account to be added to your project as required. Any team member may add you to the Skype groups as required. You should at least be in: Berlin Coders and ETHDEV on Skype and #ethereum-dev on IRC.
+Everyone should have a GitHub account and possibly PT account. Usage of Waffle comes from signing in through the GitHub account. Communication is done mostly through gitter.
 
 ### Coding Style
 
-The C++ coding style is defined [here](https://raw.githubusercontent.com/ethereum/webthree-umbrella/develop/CodingStandards.txt). It should be read thoroughly, understood and respected at all times.
+The C++ coding style is defined [here](https://raw.githubusercontent.com/ethereum/webthree-umbrella/develop/CodingStandards.txt).
 
 ### No Warnings, cpp-lint
 
-All patches submitted and merged must compile on all platforms with no warnings. cpp-lint should analyse it and find no issues (false positives notwithstanding).
+All patches submitted and merged must compile on all platforms with no warnings.
 
 ### Peer Review
 
-Our peer review process presently involves: submitting a GHPR (GitHub Pull Request) to the main repository, tagging it with "needsreview", enrolling another team member to review the PR and wait until they switch the tag with "looksgood" or "gotissues". In the case of "gotissues", alter the PR to address the issues and repeat. In the case of "looksgood", it will be reviewed by me, potentially go through the "gotissues" cycle again and eventually be merged into the develop branch.
+Our peer review process presently involves: submitting a GHPR (GitHub Pull Request) against the develop branch, tagging it with "pleasereview", enrolling another team member to review the PR and wait until they switch the tag to "looksgood" or "gotissues". In the case of "gotissues", alter the PR to address the issues and repeat. In the case of "looksgood" and if at least two core team members (this might include the original author) are confident with the change, it can be merged.
 
-Once we are happy that develop branch is stable attains a particular milestone, we merge into master branch which automatically updates all of the download links on the website.
+The develop branch should always be in a "ready to use" state, it cannot be any less stable than the release branch, although it might include unfinished features (which should be either turned off or hidden from the user).
 
 ### Testing
 
@@ -38,9 +35,13 @@ All self-contained units should include a suite of unit tests. Protocol addition
 
 When unit tests are difficult, integration tests should be included in the same place.
 
+### Documentation
+
+Please use doxygen-style documentation in the source code and also write appropriate end-user documentation for new features. The documentation should (if available) be placed in the `docs` subfolder of the mix, solidity webthree-umbrella (otherwise) sub-repository.
+
 ### CI
 
-No patch should be submitted unless it builds cleanly on all platforms of the CI System (Jenkins)
+No patch should be submitted unless it builds cleanly on all platforms of the CI System (Jenkins) and all tests pass.
 
 ### Agile PM
 
