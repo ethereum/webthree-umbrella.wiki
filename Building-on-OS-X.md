@@ -61,7 +61,12 @@ NB:  Both the LLVM and Qt5 steps take many hours on most people's machines, beca
     git clone --recursive https://github.com/ethereum/webthree-umbrella.git
     cd webthree-umbrella
 
-### EITHER generate makefile and build on command-line
+### Make
+You can either generate a makefile and build on command-line or generate an Xcode project and build Ethereum in the IDE.
+
+#### Generate a makefile
+
+From the project root:
 
     mkdir build
     cd build
@@ -71,15 +76,15 @@ NB:  Both the LLVM and Qt5 steps take many hours on most people's machines, beca
 
 This will also install the cli tool and libs into /usr/local.
 
-### OR generate XCode project and build in the IDE
+#### Xcode
 
 From the project root:
 
     mkdir build_xc
     cd build_xc
-    LLVM_DIR=/usr/local/Cellar/llvm/HEAD/lib/cmake cmake -G xcode ..
+    LLVM_DIR=/usr/local/Cellar/llvm/HEAD/lib/cmake cmake -G Xcode ..
 
-This will generate an xcode project file along with some configs for you: **cpp-ethereum.xcodeproj**. Open this file in XCode and you should be able to build the project
+This will generate an Xcode project file along with some configs for you: **cpp-ethereum.xcodeproj**. Open this file in XCode and you should be able to build the project
 
 ## Troubleshooting
 
