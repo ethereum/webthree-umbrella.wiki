@@ -3,6 +3,7 @@
 To ensure a high and consistent standard of code, the C++ team employs:
 
 - a strict "no warnings" attitude
+    - TODO - We currently have [warnings which need fixing!](https://github.com/ethereum/webthree-umbrella/issues/219)
 - strict adherence to a specific coding style
 - a strict peer-review process utilising GitHub's Pull-Request system (no pushes to origin)
 - a comprehensive unit & integration test framework
@@ -13,7 +14,7 @@ All C++-team members should conform to this development methodology.
 
 ### Initiation
 
-Everyone should have a GitHub account and possibly PT account. Usage of Waffle comes from signing in through the GitHub account. Communication is done mostly through gitter.
+Everyone should have a GitHub account. Usage of Waffle comes from signing in through the GitHub account. Communication is done mostly through the [C++ Gitter Channel](https://gitter.im/ethereum/cpp-ethereum).
 
 ### Coding Style
 
