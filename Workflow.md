@@ -8,7 +8,7 @@ To ensure a high and consistent standard of code, the C++ team employs:
 - a strict peer-review process utilising GitHub's Pull-Request system (no pushes to origin)
 - a comprehensive unit & integration test framework
 - continuous integration to ensure clean builds and non-failing tests on all supported platforms
-- Agile PM methods - either a SCRUM-style tracker (PT) or Kanban-style (Waffle).
+- Agile PM methods - either a SCRUM-style tracker ([Pivotal Tracker[(https://www.pivotaltracker.com)) or Kanban-style ([Waffle](https://waffle.io)).
 
 All C++-team members should conform to this development methodology.
 
