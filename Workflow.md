@@ -14,7 +14,9 @@ All C++-team members should conform to this development methodology.
 
 ### Initiation
 
-Everyone should have a GitHub account. Usage of Waffle comes from signing in through the GitHub account. Communication is done mostly through the [C++ Gitter Channel](https://gitter.im/ethereum/cpp-ethereum).
+- Everyone should have a GitHub account
+- Usage of Waffle comes from signing in through the GitHub account
+- Communication is done mostly through the [C++ Gitter Channel](https://gitter.im/ethereum/cpp-ethereum)
 
 ### Coding Style
 
