@@ -48,7 +48,6 @@ Homebrew wraps up the manual build process for the latest version of **webthree-
 ### Install dependencies
 
     brew install boost --c++11
-    brew install boost-python --c++11
     brew install cmake cryptopp miniupnpc leveldb gmp jsoncpp libmicrohttpd libjson-rpc-cpp
     brew install homebrew/versions/v8-315
     brew install llvm --HEAD --with-clang
