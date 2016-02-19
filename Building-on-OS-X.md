@@ -6,7 +6,11 @@ It is impossible for us to avoid breaks because [Homebrew is a "rolling release"
 
 If you hit build breaks for OS X please look through the [Github issues](https://github.com/ethereum/webthree-umbrella/issues), and comment on an existing issue if one exists, or create a new issue if you are experiencing something new.  Please alert [C++ gitter channel](https://gitter.im/ethereum/cpp-ethereum) and we can try to get these issues resolved together.
 
-These instructions **might** work for older OS X versions, but for best results use [OS X El Capitan (10.11)](https://en.wikipedia.org/wiki/OS_X_El_Capitan).
+We **only** support these OS X versions.  Older releases are **known broken** and will never be supported.
+
+- [OS X Yosemite (10.10)](https://en.wikipedia.org/wiki/OS_X_Yosemite)
+- [OS X El Capitan (10.11)](https://en.wikipedia.org/wiki/OS_X_El_Capitan)
+
 
 # Before doing anything else ...
 
