@@ -85,7 +85,7 @@ From the project root:
 
     mkdir build_xc
     cd build_xc
-    LLVM_DIR=/usr/local/Cellar/llvm/HEAD/lib/cmake cmake -G Xcode ..
+    LLVM_DIR=/usr/local/opt/llvm/lib/cmake cmake -G Xcode ..
 
 This will generate an Xcode project file along with some configs for you: **cpp-ethereum.xcodeproj**. Open this file in XCode and you should be able to build the project
 
