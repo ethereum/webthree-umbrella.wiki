@@ -73,7 +73,7 @@ From the project root:
 
     mkdir build
     cd build
-    LLVM_DIR=/usr/local/Cellar/llvm/HEAD/lib/cmake cmake ..
+    LLVM_DIR=/usr/local/opt/llvm/lib/cmake cmake ..
     make -j6
     make install
 
