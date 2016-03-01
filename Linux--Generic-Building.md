@@ -7,6 +7,7 @@ You can build cpp-ethereum using umbrella project or by cloning modules separate
 git clone --recursive https://github.com/ethereum/webthree-umbrella
 cd webthree-umbrella
 git checkout release
+git submodule update
 mkdir build
 cd build
 cmake ..
