@@ -1,17 +1,17 @@
 # Building
-You can build cpp-ethereum using umbrella project or by cloning modules separately. Note the default branch when cloning modules is develop
+You can build cpp-ethereum using umbrella project or by cloning modules separately. Note the default branch when cloning modules is `develop`.   For the umbrella, you can also use the `release` branch, which corresponds to the most recent versioned release of the codebase.
 
 ## Building using umbrella project
 
 ```bash
 git clone --recursive https://github.com/ethereum/webthree-umbrella
 cd webthree-umbrella
-git checkout release
+git checkout develop
 git submodule update
 mkdir build
 cd build
 cmake ..
-make -j 8
+make
 ```
 
 ## Building modules separately
@@ -25,7 +25,7 @@ Instead of using the umbrella project one can also build each module and its dep
 ```bash
 git clone https://github.com/ethereum/webthree-helpers
 cd webthree-helpers
-git checkout release
+git checkout develop
 ```
 
 ####2. Clone/update the repos for the project you want to build
@@ -71,84 +71,75 @@ Both `ethupdate.sh` and `ethbuild.sh` have their own set of arguments. To learn 
 If you plan to use those scripts often I would advise copying them into some kind of user local binary directory that you have added to the `PATH`, like say `~/.local/bin` so that you can work without relative directories.
 
 
-
 ### Manual way
 ```bash
 # build third party libraries
 git clone https://github.com/ethereum/webthree-helpers
 cd webthree-helpers
-git checkout release
 cd utils
 mkdir build
 cd build
 cmake ..
-make -j 8
+make
 cd ../../..
 
 # build libweb3core
 git clone https://github.com/ethereum/libweb3core
 cd libweb3core
-git checkout release
 mkdir build
 cd build
 cmake ..
-make -j 8
+make
 cd ../..
 
 # build libethereum
 git clone https://github.com/ethereum/libethereum
 cd libethereum
-git checkout release
 mkdir build
 cd build
 cmake ..
-make -j 8
+make
 cd ../..
 
 # build solidity
 git clone https://github.com/ethereum/solidity
 cd solidity
-git checkout release
 mkdir build
 cd build
 cmake ..
-make -j 8
+make
 cd ../..
 
 # clone web3.js
 git clone https://github.com/ethereum/web3.js
 cd web3.js
-git checkout release
 cd ..
 
 # build webthree
 git clone https://github.com/ethereum/webthree
 cd webthree
-git checkout release
 mkdir build
 cd build
 cmake ..
-make -j 8
+make
 cd ../..
 
 # build mix
 git clone https://github.com/ethereum/mix
 cd mix
-git checkout release
 mkdir build
 cd build
 cmake ..
-make -j 8
+make
 cd ../..
 
 # build alethzero && alethone
 git clone https://github.com/ethereum/alethzero
 cd alethzero
-git checkout release
 mkdir build
 cd build
 cmake ..
-make -j 8
+make
 cd ../..
 
 ```
@@ -159,7 +150,6 @@ To enable support for the common Ethereum unit tests (CEUT), clone the tests rep
 ```
 git clone https://github.com/ethereum/tests
 cd tests
-git checkout develop
 cd ..
 ```
 
