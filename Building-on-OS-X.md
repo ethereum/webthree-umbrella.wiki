@@ -52,12 +52,11 @@ Homebrew wraps up the manual build process for the latest version of **webthree-
 ### Install dependencies
 
     brew install boost --c++11
-    brew install cmake cryptopp miniupnpc leveldb gmp jsoncpp libmicrohttpd libjson-rpc-cpp
+    brew install cmake cryptopp miniupnpc leveldb gmp jsoncpp libmicrohttpd libjson-rpc-cpp llvm37
     brew install homebrew/versions/v8-315
-    brew install llvm --HEAD --with-clang
     brew install qt5 --with-d-bus
 
-NB:  Both the LLVM and Qt5 steps take many hours on most people's machines, because they are using non-default build settings which result in build-from-source on these two huge codebases.   The Qt5 build also appears to use around 20Gb of temporary disk space.   Beware!
+NB:  The Qt5 step takes many hours on most people's machines, because it is using non-default build settings which result in build-from-source.  It also appears to use around 20Gb of temporary disk space.   Beware!
 
 ### Clone source code repository, including sub-modules
 
@@ -73,7 +72,7 @@ From the project root:
 
     mkdir build
     cd build
-    LLVM_DIR=/usr/local/opt/llvm/lib/cmake cmake ..
+    cmake ..
     make -j6
     make install
 
@@ -85,7 +84,7 @@ From the project root:
 
     mkdir build_xc
     cd build_xc
-    LLVM_DIR=/usr/local/opt/llvm/lib/cmake cmake -G Xcode ..
+    cmake -G Xcode ..
 
 This will generate an Xcode project file along with some configs for you: **cpp-ethereum.xcodeproj**. Open this file in XCode and you should be able to build the project
 
