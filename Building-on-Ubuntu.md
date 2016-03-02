@@ -52,12 +52,7 @@ sudo apt-get -y update
 sudo apt-get -y upgrade
 ```
 
-You'll need to install several develop packages if you want to build the full suite, including the GUI components. Here is a list of minimal requirements for (some of) the packages you'll need:
-
-* Qt 5.5 or higher
-* llvm 3.7
-
-Use the following command to add the develop packages:
+You'll need to install several develop packages if you want to build the full suite, including the GUI components. Use the following command to add the develop packages:
 
 ```
 sudo apt-get -y install build-essential git cmake libboost-all-dev libgmp-dev libleveldb-dev libminiupnpc-dev libreadline-dev libncurses5-dev libcurl4-openssl-dev libcryptopp-dev libmicrohttpd-dev libjsoncpp-dev libargtable2-dev llvm-3.7-dev libedit-dev mesa-common-dev ocl-icd-libopencl1 opencl-headers libgoogle-perftools-dev qtbase5-dev qt5-default qtdeclarative5-dev libqt5webkit5-dev libqt5webengine5-dev ocl-icd-dev libv8-dev libz-dev
@@ -74,11 +69,6 @@ sudo apt-get -y install libjson-rpc-cpp-dev
 ```
 sudo apt-get -y install libjsonrpccpp-dev 
 ```
-
-If you have Qt already installed elsewhere, make sure you have version 5.5, and set your path accordingly, e.g.
-```
-export CMAKE_PREFIX_PATH=/opt/Qt/5.5/gcc_64
-``` 
 
 In order to run mix after building, you may need to install extra Qt modules:
 ```
