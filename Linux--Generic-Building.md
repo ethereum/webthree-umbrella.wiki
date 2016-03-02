@@ -6,7 +6,7 @@ You can build cpp-ethereum using umbrella project or by cloning modules separate
 ```bash
 git clone --recursive https://github.com/ethereum/webthree-umbrella
 cd webthree-umbrella
-git checkout develop
+git checkout release
 git submodule update
 mkdir build
 cd build
@@ -68,7 +68,7 @@ scripts/ethbuild.sh --no-git --cores $(nproc) --project solidity -DEVMJIT=0 -DET
 
 Both `ethupdate.sh` and `ethbuild.sh` have their own set of arguments. To learn more about them issue a call for `--help`.
 
-If you plan to use those scripts often I would advise copying them into some kind of user local binary directory that you have added to the `PATH`, like say `~/.local/bin` so that you can work without relative directories.
+If you plan to use those scripts often we would advise copying them into some kind of user local binary directory that you have added to the `PATH`, like say `~/.local/bin` so that you can work without relative directories.
 
 
 ### Manual way
@@ -154,7 +154,7 @@ cd ..
 ```
 
 You will also need to set the Tests Path in your bashrc/zshrc:
-```sh
+```
 # - set ethereum tests path -
 export ETHEREUM_TEST_PATH=/path/to/tests/
 ```
