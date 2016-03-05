@@ -73,6 +73,9 @@ Both `ethupdate.sh` and `ethbuild.sh` have their own set of arguments. To learn 
 If you plan to use those scripts often we would advise copying them into some kind of user local binary directory that you have added to the `PATH`, like say `~/.local/bin` so that you can work without relative directories.
 
 ### Manual way
+
+_Note: The manual instructions **do not work for 32-bit systems.**_
+
 ```bash
 # build third party libraries
 git clone https://github.com/ethereum/webthree-helpers
