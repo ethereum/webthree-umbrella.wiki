@@ -8,26 +8,33 @@ Before you can build the source, you need several tools and dependencies for the
 
 First, update your repositories. Not all packages are provided in the main Ubuntu repository, those you'll get from the Ethereum PPA and the LLVM archive.
 
-**NOTE: 14.04 users, you'll need the latest version of cmake. For this, use:**
+_NOTE: 14.04 users, you'll need the latest version of cmake. For this, use:_
+
 ```
 sudo apt-add-repository ppa:george-edison55/cmake-3.x
 ```
-
 Now add all the rest:
 
-**Note: If you just want to [build the Solidity compiler](https://github.com/ethereum/webthree-umbrella/wiki/Linux--Generic-Building#3-build-the-repos-for-the-project-you-want-to-build), you neither need LLVM nor Qt. **
+_NOTE: If you just want to [build the Solidity compiler](https://github.com/ethereum/webthree-umbrella/wiki/Linux--Generic-Building#3-build-the-repos-for-the-project-you-want-to-build), you neither need LLVM nor Qt._
 
 ```
 sudo apt-get -y update
 sudo apt-get -y install language-pack-en-base
 sudo dpkg-reconfigure locales
 sudo apt-get -y install software-properties-common
-wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key | sudo apt-key add -
 ```
 
-Depending on your Ubuntu version add the right [llvm-toolchain](http://llvm.org/apt/) source:
+Depending on your Ubuntu version add the right [llvm](http://llvm.org/apt/) source.
+
+_NOTE: if you are **building on a 32-bit system then do not** add this llvm source._
+
+```
+wget -O - http://llvm.org/apt/llvm-snapshot.gpg.key | sudo apt-key add -
+sudo apt-get -y install llvm-3.7-dev
+```
 
 14.04:
+
 ```
 sudo add-apt-repository "deb http://llvm.org/apt/trusty/ llvm-toolchain-trusty-3.7 main"
 ```
@@ -55,7 +62,13 @@ sudo apt-get -y upgrade
 You'll need to install several develop packages if you want to build the full suite, including the GUI components. Use the following command to add the develop packages:
 
 ```
-sudo apt-get -y install build-essential git cmake libboost-all-dev libgmp-dev libleveldb-dev libminiupnpc-dev libreadline-dev libncurses5-dev libcurl4-openssl-dev libcryptopp-dev libmicrohttpd-dev libjsoncpp-dev libargtable2-dev llvm-3.7-dev libedit-dev mesa-common-dev ocl-icd-libopencl1 opencl-headers libgoogle-perftools-dev qtbase5-dev qt5-default qtdeclarative5-dev libqt5webkit5-dev libqt5webengine5-dev ocl-icd-dev libv8-dev libz-dev
+sudo apt-get -y install build-essential git cmake libboost-all-dev libgmp-dev libleveldb-dev libminiupnpc-dev libreadline-dev libncurses5-dev libcurl4-openssl-dev libcryptopp-dev libmicrohttpd-dev libjsoncpp-dev libargtable2-dev libedit-dev mesa-common-dev ocl-icd-libopencl1 opencl-headers libgoogle-perftools-dev qtbase5-dev qt5-default qtdeclarative5-dev libqt5webkit5-dev libqt5webengine5-dev ocl-icd-dev libv8-dev libz-dev
+```
+
+If you are building on a **64-bit system only** then add the llvm develop packages:
+
+```
+sudo apt-get -y install llvm-3.7-dev
 ```
 
 JSON-RPC dev has been renamed in 15.10, so use the right version:
