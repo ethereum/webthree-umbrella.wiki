@@ -10,4 +10,4 @@ yum install git automake autoconf libtool cmake gcc gcc-c++ xkeyboard-config \
             python-devel
 ```
 
-The you can follow the [[Linux  Generic Building]] guide to build.
+Then you can follow the [[Linux  Generic Building]] guide to build.
