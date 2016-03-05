@@ -3,7 +3,7 @@ Here is how to get the dependencies needed to build the latest webthree-umbrella
 First install dependencies provided by the main repos:
 
 ```
-zypper in git automake autoconf libtool cmake gcc gcc-c++ xkeyboard-config leveldb-devel boost-devel gmp-devel cryptopp-devel libminiupnpc-devel libqt5-qtbase-common-devel libqt5-qtdeclarative-devel libQTWebKit-devel libqt5-qtwebengine-devel libQt5Concurrent-devel Mesa ncurses-devel readline-devel libcurl-devel llvm llvm-clang llvm-clang-devel llvm-devel libLLVM binutils libmicrohttp-devel jsoncpp-devel opencl-headers-1.2 zlib-devel
+zypper in git automake autoconf libtool cmake gcc gcc-c++ xkeyboard-config leveldb-devel boost-devel gmp-devel cryptopp-devel libminiupnpc-devel libqt5-qtbase-common-devel libqt5-qtdeclarative-devel libQTWebKit-devel libqt5-qtwebengine-devel libQt5Concurrent-devel Mesa ncurses-devel readline-devel libcurl-devel llvm llvm-clang llvm-clang-devel llvm-devel libLLVM binutils libmicrohttp-devel jsoncpp-devel opencl-headers-1.2 zlib-devel fglrx64_opencl_SUSE421
 
 ```
 
