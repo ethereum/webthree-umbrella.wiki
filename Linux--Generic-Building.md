@@ -13,6 +13,7 @@ cd build
 cmake ..
 make
 ```
+_Note: The umbrella project **will not work for 32-bit builds**._
 
 ## Building modules separately
 
@@ -25,7 +26,6 @@ Instead of using the umbrella project one can also build each module and its dep
 ```bash
 git clone https://github.com/ethereum/webthree-helpers
 cd webthree-helpers
-git checkout develop
 ```
 
 ####2. Clone/update the repos for the project you want to build
@@ -58,10 +58,12 @@ As with above you can replace solidity for any project.
 
 The value of `--cores` is the number of cores the underlying builder program will try to utilize for parallel building.
 
-You can append any extra arguments to the end of the `ethbuild.sh` script and they will be simply forwarded to the cmake configure phase. So if say, you wanted to build without openCL and LLVM dependencies you would change the above command to
+You can append any extra arguments to the end of the `ethbuild.sh` script and they will be simply forwarded to the cmake configure phase.
+
+_On a **32-bit system** you will need to build **without the JIT**._
 
 ```bash
-scripts/ethbuild.sh --no-git --cores $(nproc) --project solidity -DEVMJIT=0 -DETHASHCL=0
+scripts/ethbuild.sh --no-git --cores $(nproc) --project all -DEVMJIT=OFF
 ```
 
 #### Miscellaneous info about the helper scripts
@@ -69,7 +71,6 @@ scripts/ethbuild.sh --no-git --cores $(nproc) --project solidity -DEVMJIT=0 -DET
 Both `ethupdate.sh` and `ethbuild.sh` have their own set of arguments. To learn more about them issue a call for `--help`.
 
 If you plan to use those scripts often we would advise copying them into some kind of user local binary directory that you have added to the `PATH`, like say `~/.local/bin` so that you can work without relative directories.
-
 
 ### Manual way
 ```bash
