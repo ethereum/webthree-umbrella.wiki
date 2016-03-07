@@ -14,6 +14,6 @@ These packages are not in the standard repos but can be found using the OpenSUSE
 `libv8-3`
 `v8-devel` -> If you also have v8 from the chromium repo installed the devel package will default to the 4.x branch which will not work. Use YaST or zypper to downgrade this package to 3.x
 
-You should then be able to follow the generic building on Linux instructions [https://github.com/ethereum/webthree-umbrella/wiki/Building-on-Linux](https://github.com/ethereum/webthree-umbrella/wiki/Building-on-Linux)
+Then you can follow the [[Linux  Generic Building]] guide to build.
 
 
