@@ -1,6 +1,5 @@
 ### Building
 * [[Building on Linux]]
-* [[Building on OS X]]
 * [[Building on Windows]]
 * [[Compatibility Info and Build Tips]]
 
