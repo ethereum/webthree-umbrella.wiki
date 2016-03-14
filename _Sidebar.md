@@ -1,6 +1,5 @@
 ### Building
 * [[Building on Linux]]
-* [[Building on Windows]]
 * [[Compatibility Info and Build Tips]]
 
 ### Codebase
