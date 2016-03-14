@@ -1,3 +1,9 @@
+## We made [shiny new Ethereum C++ docs for Homestead!](http://docs.ethereum.org/en/latest/ethereum-clients/cpp-ethereum/)
+
+This Wiki will be removed in the near future.
+
+***
+
 Ethereum is a Decentralised Consensus-based Deterministic Transaction Resolution Platform. Web3 is Ethereum together with associated technologies to provide a comprehensive platform for decentralised applications.
 
 In addition to the [whitepaper](https://github.com/ethereum/wiki/wiki/White-Paper), there is a [formal specification](http://gavwood.com/Paper.pdf) and a number of core implementations and associated clients.
