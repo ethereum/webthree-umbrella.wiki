@@ -1,6 +1,4 @@
 ### Using
-* [Using Ethereum CLI Client](https://gavofyork.gitbooks.io/turboethereum/content/getting_started.html)
-* [Using Mix](https://gavofyork.gitbooks.io/turboethereum/content/mix.html)
 * [[Test Universal Plug and Play]]
 * [[Local Test Net]]
 * [Tests Wiki](https://github.com/ethereum/tests/wiki)
