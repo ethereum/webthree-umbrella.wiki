@@ -1,7 +1,7 @@
 # Building
 You can build cpp-ethereum using umbrella project or by cloning modules separately. Note the default branch when cloning modules is `develop`.   For the umbrella, you can also use the `release` branch, which corresponds to the most recent versioned release of the codebase.
 
-## Building using umbrella project
+## Building using umbrella project (64-bit only)
 
 ```bash
 git clone --recursive https://github.com/ethereum/webthree-umbrella
@@ -13,7 +13,7 @@ cd build
 cmake ..
 make
 ```
-_Note: The umbrella project **will not work for 32-bit builds**._
+_Note: The umbrella project **will not work for 32-bit builds**._ 
 
 ## Building modules separately
 
