@@ -3,7 +3,8 @@ The following guide has been tested on a Fedora 23, 64bit system. First, we need
 ```bash
 sudo dnf install llvm llvm-devel cmake boost boost-devel jsoncpp jsoncpp-devel leveldb leveldb-devel cryptopp cryptopp-devel miniupnpc miniupnpc-devel curl curl-devel argtable argtable-devel doxygen libmicrohttpd libmicrohttpd-devel gmp gmp-devel
 ```
-If you find errors with opencl, install mesa-libOpenCL-devel 
+If you find errors with opencl, install it... `sudo dnf install -y mesa-libOpenCL-devel`. 
+
 We also need the library jsonrcp-cp which unfortunately on Fedora has to be build from source. We need to download [Catch](https://github.com/philsquared/Catch), a framework for unit testing. Fedora has a package in its repository that should do that, called catch-devel, but the library jsonrcp-cpp expects it as a single header file catch.hpp in /usr/include. Luckily, we can just get it with the following commands:
 
 ```bash
