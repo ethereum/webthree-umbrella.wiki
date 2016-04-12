@@ -1,7 +1,1 @@
-Linux is the best supported environment for the Proof-of-Concept series. Several distributions are used for building:
-
-* [[Building on Ubuntu]]
-* [[Building on Fedora 20]]
-* [[Building on Fedora 21]]
-* [[Building on ArchLinux]]
-* [[Building on OpenSUSE]]
+Moved to http://ethdocs.org.   See ["Building from Source"](http://www.ethdocs.org/en/latest/ethereum-clients/cpp-ethereum/building-from-source/).
