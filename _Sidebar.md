@@ -1,6 +1,3 @@
-### Building
-* [[Compatibility Info and Build Tips]]
-
 ### Codebase
 * [[Workflow]] **READ THIS FIRST**
 * [[Releases Workflow]]
