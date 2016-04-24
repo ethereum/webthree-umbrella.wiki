@@ -3,7 +3,6 @@
 * [[Releases Workflow]]
 * [[Continuous Integration]]
 * [[Namespaces]]
-* [[House style]]
 * [Coding Standards](https://raw.githubusercontent.com/ethereum/webthree-umbrella/develop/CodingStandards.txt)
 
 ### Using
