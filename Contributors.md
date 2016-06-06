@@ -11,7 +11,7 @@ This only includes the C++ runtime and its directly supporting applications, not
 - bench
 - rlp
 
-It does not include the [evmjit repository](https://github.com/ethereum/evmjit), though [Paweł Bylica](https://github.com/chfast) is looking to relicense that code in the same way in parallel.
+It does not include the (optional) [evmjit repository](https://github.com/ethereum/evmjit), though [Paweł Bylica](https://github.com/chfast) is looking to relicense that code in the same way in parallel.
 
 
 ## cpp-ethereum contributors
