@@ -21,7 +21,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@arkpar](https://github.com/arkpar) | Arkadiy Paronyan | |
 | [@bobsummerwill](https://github.com/bobsummerwill) | Bob Summerwill | bob@summerwill.net |
 | [@chfast](https://github.com/chfast) | Paweł Bylica | chfast@gmail.com |
-| [@chriseth](https://github.com/chriseth | Christian Reitwießner | christian@reitwiessner.de |
+| [@chriseth](https://github.com/chriseth) | Christian Reitwießner | christian@reitwiessner.de |
 | [@CJentzsch](https://github.com/CJentzsch) | Christoph Jentzsch | |
 | [@debris](https://github.com/debris) | Marek Kotewicz | |
 | [@gavofyork](https://github.com/gavofyork) | Gavin Wood | gavin@quidprocode.co.uk |
