@@ -60,8 +60,11 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@artur-kink](https://github.com/artur-kink) | Artur Kink | |
 | [@austonst](https://github.com/austonst) | Auston Sterling | austonst@gmail.com |
 | [@bargst](https://github.com/bargst) | Bargst | bargst@wasabout.net |
+| [@csibbitt](https://github.com/csibbitt) | | |
+| [@cdetrio](https://github.com/cdetrio) | Casey Detrio | cdetrio@gmail.com |
 | [@chulsupark](https://github.com/chulsupark) | | |
 | [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | |
+| [@eco](https://github.com/eco) | Brad Anderson | |
 | [@Erkan-Yilmaz](https://github.com/Erkan-Yilmaz) | Erkan Yilmaz | |
 | [@etherninja](https://github.com/etherninja) | Yates Randall | yates@myself.com |
 | [@fjl](https://github.com/fjl) | Felix Lange | fjl@ethereum.org |
@@ -76,9 +79,16 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@kaustavha](https://github.com/kaustavha) | Kaustav Haldar | |
 | [@kejace](https://github.com/kejace) | Kristoffer Josefsson | |
 | [@larspensjo](https://github.com/larspensjo) | Lars Pensjö | lars.pensjo@gmail.com |
+| [@MelissaCole](https://github.com/MelissaCole) | Melissa Cole | |
+| [@mquandalle](https://github.com/mquandalle) | Maxime Quandalle | |
 | [@nejucomo](https://github.com/nejucomo) | Nathan Wilcox | |
 | [@nicksavers](https://github.com/nicksavers) | Nick Savers | |
 | [@pompomJuice](https://github.com/pompomJuice) | Vern | |
 | [@psalami](https://github.com/psalami) | Patrick Salami | |
+| [@ryepdx](https://github.com/ryepdx) | Ryan Casey | |
 | [@SharpCoiner](https://github.com/SharpCoiner) | | |
 | [@tymat](https://github.com/tymat) | Anthony Eufemio | ace@dgx.io |
+| [@vipjeffreylee](https://github.com/vipjeffreylee) | Jeffrey Lee | |
+| [@xeroc](https://github.com/xeroc) | Fabian Schuh | |
+| [@zelig](https://github.com/zelig) | Viktor Trón | |
+
