@@ -20,4 +20,5 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 |-------|-----------|----------------|
 | [@bobsummerwill](https://github.com/bobsummerwill) | Bob Summerwill | bob@summerwill.net |
 | [@chfast](https://github.com/chfast) | Paweł Bylica | chfast@gmail.com |
+| [@debris](https://github.com/debris) | Marek Kotewicz |
 | [@gavofyork](https://github.com/gavofyork) | Gavin Wood |
