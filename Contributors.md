@@ -32,6 +32,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@danielhams](https://github.com/danielhams) | Daniel Hams | daniel.hams@gmail.com |
 | [@debris](https://github.com/debris) | Marek Kotewicz | |
 | [@gavofyork](https://github.com/gavofyork) | Gavin Wood | gavin@quidprocode.co.uk |
+| [@gcolvin](https://github.com/gcolvin) | Greg Colvin | greg@colvin.org |
 | [@Genoil](https://github.com/Genoil) | | |
 | [@giact](https://github.com/giact) | Giacomo Tazzari | giacomo.tazzari@gmail.com |
 | [@gluk256](https://github.com/gluk256) | Vlad Gluhovsky | |
@@ -39,14 +40,17 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@josephyzhou](https://github.com/josephyzhou) | Joe Zhou | |
 | [@LefterisJP](https://github.com/LefterisJP) | Lefteris Karapetsas | |
 | [@LianaHus](https://github.com/LianaHus) | Liana Husikyan | |
+| [@mancoast](https://github.com/mancoast) | Robert Pancoast | RobertPancoast77@gmail.com |
 | [@Mashatan](https://github.com/Mashatan) | Ali Mashatan | ali.mashatan@gmail.com |
 | [@msimovic](https://github.com/msimovic) | Marko Simovic | |
 | [@obscuren](https://github.com/obscuren) | Jeffrey Wilcke | |
 | [@onepremise](https://github.com/onepremise) | Jason Huntley | onepremise@gmail.com |
 | [@programmerTim](https://github.com/programmerTim) | Tim Hughes | |
 | [@guanqun](https://github.com/guanqun) | Quanqun Lu | guanqun.lu@gmail.com |
+| [@rainbeam](https://github.com/rainbeam) | rain | rainbeam@riseup.net |
+| [@smartbitcoin](https://github.com/smartbitcoin) | Jinius Tu | smartbitcoin@gmail.com |
 | [@subtly](https://github.com/subtly) | Alex Leverington | |
-| [@buterin](https://github.com/vbuterin) | Vitalik Buterin | |
+| [@vbuterin](https://github.com/vbuterin) | Vitalik Buterin | |
 | [@yann300](https://github.com/yann300) | Yann Levreau | |
 | [@wanderer](https://github.com/wanderer) | Martin Becze | |
 | [@winsvega](https://github.com/winsvega) | Dimitry Koklov | |
@@ -56,6 +60,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
+| [@area](https://github.com/area) | | | 
 | [@AronVanAmmers](https://github.com/AronVanAmmers) | Aron van Ammers | aron@blockstars.io |
 | [@artur-kink](https://github.com/artur-kink) | Artur Kink | |
 | [@austonst](https://github.com/austonst) | Auston Sterling | austonst@gmail.com |
@@ -65,30 +70,37 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@chulsupark](https://github.com/chulsupark) | | |
 | [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | |
 | [@eco](https://github.com/eco) | Brad Anderson | |
+| [@enriquefynn](https://github.com/enriquefynn) | Enrique Fynn | |
 | [@Erkan-Yilmaz](https://github.com/Erkan-Yilmaz) | Erkan Yilmaz | |
 | [@etherninja](https://github.com/etherninja) | Yates Randall | yates@myself.com |
 | [@fjl](https://github.com/fjl) | Felix Lange | fjl@ethereum.org |
+| [@fossilet](https://github.com/fossilet) | Yongzhi Pan | panyongzhi@gmail.com |
 | [@frewsxcv](https://github.com/frewsxcv) | Corey Farwell | coreyf@rwell.org |
 | [@Gustav-Simonsson](https://github.com/Gustav-Simonsson) | Gustav Simonsson | |
 | [@heavyplayer2](https://github.com/heavyplayer2) | Heavy Player | |
 | [@holiman](https://github.com/holiman) | Martin Holst Swende | martin.github@swende.se |
 | [@imifos](https://github.com/imifos) | Tasha Carl | |
+| [@ijcoe6ru](https://github.com/ijcoe6ru) | | |
 | [@ivan1986](https://github.com/ivan1986) | Ivan Borzenkov | |
 | [@jgabios](https://github.com/jgabios) | Gabriel Munteanu | |
 | [@jorisbontje](https://github.com/jorisbontje) | Joris Bontje | |
 | [@kaustavha](https://github.com/kaustavha) | Kaustav Haldar | |
 | [@kejace](https://github.com/kejace) | Kristoffer Josefsson | |
 | [@larspensjo](https://github.com/larspensjo) | Lars Pensjö | lars.pensjo@gmail.com |
+| [@Legogris](https://github.com/Legogris) | Robert Edström | |
 | [@MelissaCole](https://github.com/MelissaCole) | Melissa Cole | |
+| [@moneroexamples](https://github.com/moneroexamples) | mWo | mwo@keemail.me |
 | [@mquandalle](https://github.com/mquandalle) | Maxime Quandalle | |
 | [@nejucomo](https://github.com/nejucomo) | Nathan Wilcox | |
 | [@nicksavers](https://github.com/nicksavers) | Nick Savers | |
 | [@pompomJuice](https://github.com/pompomJuice) | Vern | |
 | [@psalami](https://github.com/psalami) | Patrick Salami | |
+| [@redsquirrel](https://github.com/redsquirrel) | Dave Hoover | |
 | [@ryepdx](https://github.com/ryepdx) | Ryan Casey | |
 | [@SharpCoiner](https://github.com/SharpCoiner) | | |
 | [@tymat](https://github.com/tymat) | Anthony Eufemio | ace@dgx.io |
 | [@vipjeffreylee](https://github.com/vipjeffreylee) | Jeffrey Lee | |
 | [@xeroc](https://github.com/xeroc) | Fabian Schuh | |
+| [@zant95](https://github.com/zant95) | Héctor Molinero | hector@molinero.xyz |
 | [@zelig](https://github.com/zelig) | Viktor Trón | |
 
