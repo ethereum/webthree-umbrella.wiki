@@ -28,7 +28,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@chriseth](https://github.com/chriseth) | Christian Reitwießner | christian@reitwiessner.de |
 | [@CJentzsch](https://github.com/CJentzsch) | Christoph Jentzsch | |
 | [@CodeShark](https://github.com/CodeShark) | Eric Lombrozo | |
-| [@cubedro](ehttps://github.com/cubedro) | Marian Oancea | |
+| [@cubedro](https://github.com/cubedro) | Marian Oancea | |
 | [@danielhams](https://github.com/danielhams) | Daniel Hams | daniel.hams@gmail.com |
 | [@debris](https://github.com/debris) | Marek Kotewicz | |
 | [@gavofyork](https://github.com/gavofyork) | Gavin Wood | gavin@quidprocode.co.uk |
