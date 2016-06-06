@@ -55,7 +55,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@winsvega](https://github.com/winsvega) | Dimitry Koklov | |
 | [@xcthulhu](https://github.com/xcthulhu) | Matthew Wampler-Doty | |
 
-## cpp-ethereum minor contributors (< 100 LOC)
+## cpp-ethereum minor contributors (< 100 LOC, 44 people)
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
