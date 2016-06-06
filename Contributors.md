@@ -18,16 +18,41 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
+| [@alexvandesande](https://github.com/alexvandesande) | Alex Van De Sande | |
 | [@arkpar](https://github.com/arkpar) | Arkadiy Paronyan | |
+| [@autolycus](https://github.com/autolycus) | | |
+| [@azawlocki](https://github.com/azawlocki) | Artur Zawlocki | |
 | [@bobsummerwill](https://github.com/bobsummerwill) | Bob Summerwill | bob@summerwill.net |
+| [@caktux](https://github.com/caktux) | Vincent G | |
 | [@chfast](https://github.com/chfast) | Paweł Bylica | chfast@gmail.com |
 | [@chriseth](https://github.com/chriseth) | Christian Reitwießner | christian@reitwiessner.de |
 | [@CJentzsch](https://github.com/CJentzsch) | Christoph Jentzsch | |
+| [@CodeShark](https://github.com/CodeShark) | Eric Lombrozo | |
+| [@cubedro](ehttps://github.com/cubedro) | Marian Oancea | |
+| [@danielhams](https://github.com/danielhams) | Daniel Hams | daniel.hams@gmail.com |
 | [@debris](https://github.com/debris) | Marek Kotewicz | |
 | [@gavofyork](https://github.com/gavofyork) | Gavin Wood | gavin@quidprocode.co.uk |
+| [@Genoil](https://github.com/Genoil) | | |
+| [@giact](https://github.com/giact) | Giacomo Tazzari | giacomo.tazzari@gmail.com |
+| [@gluk256](https://github.com/gluk256) | Vlad Gluhovsky | |
+| [@Gustav-Simonsson](https://github.com/Gustav-Simonsson) | Gustav Simonsson | |
+| [@imifos](https://github.com/imifos) | Tasha Carl | |
+| [@jesuscript](https://github.com/jesuscript) | Konstantin Kudryavtsev | |
+| [@josephyzhou](https://github.com/josephyzhou) | Joe Zhou | |
 | [@LefterisJP](https://github.com/LefterisJP) | Lefteris Karapetsas | |
+| [@LianaHus](https://github.com/LianaHus) | Liana Husikyan | |
+| [@Mashatan](https://github.com/Mashatan) | Ali Mashatan | ali.mashatan@gmail.com |
+| [@msimovic](https://github.com/msimovic) | Marko Simovic | |
+| [@obscuren](https://github.com/obscuren) | Jeffrey Wilcke | |
+| [@onepremise](https://github.com/onepremise) | Jason Huntley | onepremise@gmail.com |
+| [@programmerTim](https://github.com/programmerTim) | Tim Hughes | |
+| [@guanqun](https://github.com/guanqun) | Quanqun Lu | guanqun.lu@gmail.com |
+| [@SharpCoiner](https://github.com/SharpCoiner) | | |
 | [@subtly](https://github.com/subtly) | Alex Leverington | |
+| [@buterin](https://github.com/vbuterin) | Vitalik Buterin | |
 | [@yann300](https://github.com/yann300) | Yann Levreau | |
+| [@wanderer](https://github.com/wanderer) | Martin Becze | |
 | [@winsvega](https://github.com/winsvega) | Dimitry Koklov | |
+| [@xcthulhu](https://github.com/xcthulhu) | Matthew Wampler-Doty | |
 
 
