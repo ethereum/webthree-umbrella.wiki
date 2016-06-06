@@ -14,7 +14,7 @@ This only includes the C++ runtime and its directly supporting applications, not
 It does not include the (optional) [evmjit repository](https://github.com/ethereum/evmjit), though [Paweł Bylica](https://github.com/chfast) is looking to relicense that code in the same way in parallel.
 
 
-## cpp-ethereum contributors
+## cpp-ethereum primary contributors (> 100 LOC)
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
@@ -35,8 +35,6 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@Genoil](https://github.com/Genoil) | | |
 | [@giact](https://github.com/giact) | Giacomo Tazzari | giacomo.tazzari@gmail.com |
 | [@gluk256](https://github.com/gluk256) | Vlad Gluhovsky | |
-| [@Gustav-Simonsson](https://github.com/Gustav-Simonsson) | Gustav Simonsson | |
-| [@imifos](https://github.com/imifos) | Tasha Carl | |
 | [@jesuscript](https://github.com/jesuscript) | Konstantin Kudryavtsev | |
 | [@josephyzhou](https://github.com/josephyzhou) | Joe Zhou | |
 | [@LefterisJP](https://github.com/LefterisJP) | Lefteris Karapetsas | |
@@ -47,7 +45,6 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@onepremise](https://github.com/onepremise) | Jason Huntley | onepremise@gmail.com |
 | [@programmerTim](https://github.com/programmerTim) | Tim Hughes | |
 | [@guanqun](https://github.com/guanqun) | Quanqun Lu | guanqun.lu@gmail.com |
-| [@SharpCoiner](https://github.com/SharpCoiner) | | |
 | [@subtly](https://github.com/subtly) | Alex Leverington | |
 | [@buterin](https://github.com/vbuterin) | Vitalik Buterin | |
 | [@yann300](https://github.com/yann300) | Yann Levreau | |
@@ -55,4 +52,10 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@winsvega](https://github.com/winsvega) | Dimitry Koklov | |
 | [@xcthulhu](https://github.com/xcthulhu) | Matthew Wampler-Doty | |
 
+## cpp-ethereum minor contributors (< 100 LOC)
 
+| Login | Name | e-mail address |
+|-------|-----------|----------------|
+| [@Gustav-Simonsson](https://github.com/Gustav-Simonsson) | Gustav Simonsson | |
+| [@imifos](https://github.com/imifos) | Tasha Carl | |
+| [@SharpCoiner](https://github.com/SharpCoiner) | | |
