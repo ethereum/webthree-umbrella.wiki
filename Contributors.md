@@ -1,0 +1,23 @@
+## What is this list?
+
+This is a list of contributors to the code for the to-be-reconstituted [cpp-ethereum repository](https://github.com/ethereum/cpp-ethereum), which we are seeking to relicense as [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0), as part of our long-standing plan to [liberalize the core](https://github.com/ethereum/wiki/wiki/Licensing) to maximize its reach.
+
+This only includes the C++ runtime and its directly supporting applications, not Solidity or any of the C++ GUI applications:
+
+- eth
+- ethkey
+- ethminer
+- ethtest
+- bench
+- rlp
+
+It does not include the [evmjit repository](https://github.com/ethereum/evmjit), though [Paweł Bylica](https://github.com/chfast) is looking to relicense that code in the same way in parallel.
+
+
+## cpp-ethereum contributors
+
+| Login | Name | e-mail address |
+|-------|-----------|----------------|
+| [@bobsummerwill](https://github.com/bobsummerwill) | Bob Summerwill | bob@summerwill.net |
+| [@chfast](https://github.com/chfast) | Paweł Bylica | chfast@gmail.com |
+| [@gavofyork](https://github.com/gavofyork) | Gavin Wood |
