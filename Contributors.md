@@ -14,7 +14,7 @@ This only includes the C++ runtime and its directly supporting applications, not
 It does not include the (optional) [evmjit repository](https://github.com/ethereum/evmjit), though [Paweł Bylica](https://github.com/chfast) is looking to relicense that code in the same way in parallel.
 
 
-## cpp-ethereum primary contributors (> 100 LOC)
+## cpp-ethereum primary contributors (> 100 LOC, 36 people)
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
@@ -48,7 +48,6 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@programmerTim](https://github.com/programmerTim) | Tim Hughes | |
 | [@guanqun](https://github.com/guanqun) | Quanqun Lu | guanqun.lu@gmail.com |
 | [@rainbeam](https://github.com/rainbeam) | rain | rainbeam@riseup.net |
-| [@smartbitcoin](https://github.com/smartbitcoin) | Jinius Tu | smartbitcoin@gmail.com |
 | [@subtly](https://github.com/subtly) | Alex Leverington | |
 | [@vbuterin](https://github.com/vbuterin) | Vitalik Buterin | |
 | [@yann300](https://github.com/yann300) | Yann Levreau | |
@@ -98,6 +97,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@redsquirrel](https://github.com/redsquirrel) | Dave Hoover | |
 | [@ryepdx](https://github.com/ryepdx) | Ryan Casey | |
 | [@SharpCoiner](https://github.com/SharpCoiner) | | |
+| [@smartbitcoin](https://github.com/smartbitcoin) | Jinius Tu | smartbitcoin@gmail.com |
 | [@tymat](https://github.com/tymat) | Anthony Eufemio | ace@dgx.io |
 | [@vipjeffreylee](https://github.com/vipjeffreylee) | Jeffrey Lee | |
 | [@xeroc](https://github.com/xeroc) | Fabian Schuh | |
