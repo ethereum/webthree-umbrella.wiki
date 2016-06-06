@@ -56,6 +56,29 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
+| [@AronVanAmmers](https://github.com/AronVanAmmers) | Aron van Ammers | aron@blockstars.io |
+| [@artur-kink](https://github.com/artur-kink) | Artur Kink | |
+| [@austonst](https://github.com/austonst) | Auston Sterling | austonst@gmail.com |
+| [@bargst](https://github.com/bargst) | Bargst | bargst@wasabout.net |
+| [@chulsupark](https://github.com/chulsupark) | | |
+| [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | |
+| [@Erkan-Yilmaz](https://github.com/Erkan-Yilmaz) | Erkan Yilmaz | |
+| [@etherninja](https://github.com/etherninja) | Yates Randall | yates@myself.com |
+| [@fjl](https://github.com/fjl) | Felix Lange | fjl@ethereum.org |
+| [@frewsxcv](https://github.com/frewsxcv) | Corey Farwell | coreyf@rwell.org |
 | [@Gustav-Simonsson](https://github.com/Gustav-Simonsson) | Gustav Simonsson | |
+| [@heavyplayer2](https://github.com/heavyplayer2) | Heavy Player | |
+| [@holiman](https://github.com/holiman) | Martin Holst Swende | martin.github@swende.se |
 | [@imifos](https://github.com/imifos) | Tasha Carl | |
+| [@ivan1986](https://github.com/ivan1986) | Ivan Borzenkov | |
+| [@jgabios](https://github.com/jgabios) | Gabriel Munteanu | |
+| [@jorisbontje](https://github.com/jorisbontje) | Joris Bontje | |
+| [@kaustavha](https://github.com/kaustavha) | Kaustav Haldar | |
+| [@kejace](https://github.com/kejace) | Kristoffer Josefsson | |
+| [@larspensjo](https://github.com/larspensjo) | Lars Pensjö | lars.pensjo@gmail.com |
+| [@nejucomo](https://github.com/nejucomo) | Nathan Wilcox | |
+| [@nicksavers](https://github.com/nicksavers) | Nick Savers | |
+| [@pompomJuice](https://github.com/pompomJuice) | Vern | |
+| [@psalami](https://github.com/psalami) | Patrick Salami | |
 | [@SharpCoiner](https://github.com/SharpCoiner) | | |
+| [@tymat](https://github.com/tymat) | Anthony Eufemio | ace@dgx.io |
