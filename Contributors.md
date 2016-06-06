@@ -1,6 +1,6 @@
 ## What is this list?
 
-This is a list of contributors to the code for the to-be-reconstituted [cpp-ethereum repository](https://github.com/ethereum/cpp-ethereum), which we are seeking to relicense as [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0), as part of our long-standing plan to [liberalize the core](https://github.com/ethereum/wiki/wiki/Licensing) to maximize its reach.
+This is a list of contributors to the code for the to-be-reconstituted [cpp-ethereum repository](https://github.com/ethereum/cpp-ethereum), which we are seeking to relicense as [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0), as part of our long-standing plan to [liberalize the core](https://github.com/ethereum/wiki/wiki/Licensing) to maximize its reach.    It was built manually by [Bob Summerwill](https://github.com/bobsummerwill), though we plan to generate an equivalent page automatically in the near future, for incorporation into the [Ethereum documentation](https://ethdocs.org).
 
 This only includes the C++ runtime and its directly supporting applications, not Solidity or any of the C++ GUI applications:
 
