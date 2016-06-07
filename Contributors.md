@@ -84,7 +84,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@jgabios](https://github.com/jgabios) | Gabriel Munteanu | |
 | [@jorisbontje](https://github.com/jorisbontje) | Joris Bontje | jorisbontje@gmail.com |
 | [@kaustavha](https://github.com/kaustavha) | Kaustav Haldar | hi@kaustav.me |
-| [@kejace](https://github.com/kejace) | Kristoffer Josefsson | |
+| [@kejace](https://github.com/kejace) | Kristoffer Josefsson | kejace@gmail.com |
 | [@larspensjo](https://github.com/larspensjo) | Lars Pensjö | lars.pensjo@gmail.com |
 | [@Legogris](https://github.com/Legogris) | Robert Edström | robert.edstrom@telia.com? |
 | [@MelissaCole](https://github.com/MelissaCole) | Melissa Cole | |
