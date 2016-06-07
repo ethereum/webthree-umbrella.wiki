@@ -59,18 +59,18 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
-| [@area](https://github.com/area) | | | 
+| [@area](https://github.com/area) | Aurel Iancu | awrelll@gmail.com | 
 | [@AronVanAmmers](https://github.com/AronVanAmmers) | Aron van Ammers | aron@blockstars.io |
-| [@artur-kink](https://github.com/artur-kink) | Artur Kink | |
+| [@artur-kink](https://github.com/artur-kink) | Artur Kink | Artur.Kink@gmail.com |
 | [@austonst](https://github.com/austonst) | Auston Sterling | austonst@gmail.com |
 | [@bargst](https://github.com/bargst) | Bargst | bargst@wasabout.net |
-| [@csibbitt](https://github.com/csibbitt) | | |
+| [@csibbitt](https://github.com/csibbitt) |  Chris Sibbett? | csibbitt@gmail.com? |
 | [@cdetrio](https://github.com/cdetrio) | Casey Detrio | cdetrio@gmail.com |
-| [@chulsupark](https://github.com/chulsupark) | | |
-| [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | |
-| [@eco](https://github.com/eco) | Brad Anderson | |
-| [@enriquefynn](https://github.com/enriquefynn) | Enrique Fynn | |
-| [@Erkan-Yilmaz](https://github.com/Erkan-Yilmaz) | Erkan Yilmaz | |
+| [@chulsupark](https://github.com/chulsupark) | Chul Su Park? | |
+| [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | dennis.r.mckinnon@gmail.com |
+| [@eco](https://github.com/eco) | Brad Anderson | eco@gnuk.net |
+| [@enriquefynn](https://github.com/enriquefynn) | Enrique Fynn | enriquefynn@gmail.com |
+| [@Erkan-Yilmaz](https://github.com/Erkan-Yilmaz) | Erkan Yilmaz | Erkan77@gmail.com? |
 | [@etherninja](https://github.com/etherninja) | Yates Randall | yates@myself.com |
 | [@fjl](https://github.com/fjl) | Felix Lange | fjl@ethereum.org |
 | [@fossilet](https://github.com/fossilet) | Yongzhi Pan | panyongzhi@gmail.com |
