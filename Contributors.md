@@ -94,8 +94,10 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@nicksavers](https://github.com/nicksavers) | Nick Savers | nicksavers@gmail.com |
 | [@pompomJuice](https://github.com/pompomJuice) | Vern | |
 | [@psalami](https://github.com/psalami) | Patrick Salami | |
+| [@programonauta](https://github.com/programonauta) | Ricardo de Azevedo Brandao | rbrandao.br@gmail.com |
 | [@redsquirrel](https://github.com/redsquirrel) | Dave Hoover | dave.hoover@gmail.com |
 | [@ryepdx](https://github.com/ryepdx) | Ryan Casey | ryepdx@gmail.com? |
+| [@sebilasse](https://github.com/sebilasse) | Sebastian Lasse | input@sebastianlasse.de |
 | [@SharpCoiner](https://github.com/SharpCoiner) | | |
 | [@smartbitcoin](https://github.com/smartbitcoin) | Jinius Tu | smartbitcoin@gmail.com |
 | [@tymat](https://github.com/tymat) | Anthony Eufemio | ace@dgx.io |
