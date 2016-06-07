@@ -18,42 +18,42 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
-| [@alexvandesande](https://github.com/alexvandesande) | Alex Van De Sande | |
-| [@arkpar](https://github.com/arkpar) | Arkadiy Paronyan | |
+| [@alexvandesande](https://github.com/alexvandesande) | Alex Van De Sande | alex.vandesande@ethereum.org |
+| [@arkpar](https://github.com/arkpar) | Arkadiy Paronyan | arkady.paronyan@gmail.com |
 | [@autolycus](https://github.com/autolycus) | | |
-| [@azawlocki](https://github.com/azawlocki) | Artur Zawlocki | |
+| [@azawlocki](https://github.com/azawlocki) | Artur Zawłocki | |
 | [@bobsummerwill](https://github.com/bobsummerwill) | Bob Summerwill | bob@summerwill.net |
-| [@caktux](https://github.com/caktux) | Vincent G | |
+| [@caktux](https://github.com/caktux) | Vincent G | caktux@gmail.com |
 | [@chfast](https://github.com/chfast) | Paweł Bylica | chfast@gmail.com |
 | [@chriseth](https://github.com/chriseth) | Christian Reitwießner | christian@reitwiessner.de |
-| [@CJentzsch](https://github.com/CJentzsch) | Christoph Jentzsch | |
+| [@CJentzsch](https://github.com/CJentzsch) | Christoph Jentzsch | chr.jentzsch@gmail.com |
 | [@CodeShark](https://github.com/CodeShark) | Eric Lombrozo | |
-| [@cubedro](https://github.com/cubedro) | Marian Oancea | |
+| [@cubedro](https://github.com/cubedro) | Marian Oancea | contact@siteshop.ro |
 | [@danielhams](https://github.com/danielhams) | Daniel Hams | daniel.hams@gmail.com |
-| [@debris](https://github.com/debris) | Marek Kotewicz | |
+| [@debris](https://github.com/debris) | Marek Kotewicz | marek.kotewicz@gmail.com |
 | [@gavofyork](https://github.com/gavofyork) | Gavin Wood | gavin@quidprocode.co.uk |
 | [@gcolvin](https://github.com/gcolvin) | Greg Colvin | greg@colvin.org |
 | [@Genoil](https://github.com/Genoil) | | |
 | [@giact](https://github.com/giact) | Giacomo Tazzari | giacomo.tazzari@gmail.com |
-| [@gluk256](https://github.com/gluk256) | Vlad Gluhovsky | |
+| [@gluk256](https://github.com/gluk256) | Vlad Gluhovsky | gluk256@gmail.com |
 | [@jesuscript](https://github.com/jesuscript) | Konstantin Kudryavtsev | |
-| [@josephyzhou](https://github.com/josephyzhou) | Joe Zhou | |
-| [@LefterisJP](https://github.com/LefterisJP) | Lefteris Karapetsas | |
-| [@LianaHus](https://github.com/LianaHus) | Liana Husikyan | |
+| [@josephyzhou](https://github.com/josephyzhou) | Joe Zhou | josephyzhou@gmail.com |
+| [@LefterisJP](https://github.com/LefterisJP) | Lefteris Karapetsas | lefteris@refu.co |
+| [@LianaHus](https://github.com/LianaHus) | Liana Husikyan | liana_husikyan@yahoo.com |
 | [@mancoast](https://github.com/mancoast) | Robert Pancoast | RobertPancoast77@gmail.com |
 | [@Mashatan](https://github.com/Mashatan) | Ali Mashatan | ali.mashatan@gmail.com |
 | [@msimovic](https://github.com/msimovic) | Marko Simovic | |
-| [@obscuren](https://github.com/obscuren) | Jeffrey Wilcke | |
+| [@obscuren](https://github.com/obscuren) | Jeffrey Wilcke | stygeo@gmail.com |
 | [@onepremise](https://github.com/onepremise) | Jason Huntley | onepremise@gmail.com |
 | [@programmerTim](https://github.com/programmerTim) | Tim Hughes | |
 | [@guanqun](https://github.com/guanqun) | Quanqun Lu | guanqun.lu@gmail.com |
 | [@rainbeam](https://github.com/rainbeam) | rain | rainbeam@riseup.net |
-| [@subtly](https://github.com/subtly) | Alex Leverington | |
-| [@vbuterin](https://github.com/vbuterin) | Vitalik Buterin | |
-| [@yann300](https://github.com/yann300) | Yann Levreau | |
+| [@subtly](https://github.com/subtly) | Alex Leverington | nessence@gmail.com |
+| [@vbuterin](https://github.com/vbuterin) | Vitalik Buterin | v@buterin.com |
+| [@yann300](https://github.com/yann300) | Yann Levreau | yann.levreau@gmail.com |
 | [@wanderer](https://github.com/wanderer) | Martin Becze | |
-| [@winsvega](https://github.com/winsvega) | Dimitry Koklov | |
-| [@xcthulhu](https://github.com/xcthulhu) | Matthew Wampler-Doty | |
+| [@winsvega](https://github.com/winsvega) | Dimitry Koklov | winsvega@mail.ru |
+| [@xcthulhu](https://github.com/xcthulhu) | Matthew Wampler-Doty | matthew.wampler.doty@gmail.com |
 
 ## cpp-ethereum minor contributors (< 100 LOC, 44 people)
 
