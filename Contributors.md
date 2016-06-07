@@ -21,7 +21,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@alexvandesande](https://github.com/alexvandesande) | Alex Van De Sande |  avsa@ethereum.org |
 | [@arkpar](https://github.com/arkpar) | Arkadiy Paronyan | arkady.paronyan@gmail.com |
 | [@autolycus](https://github.com/autolycus) | | |
-| [@azawlocki](https://github.com/azawlocki) | Artur Zawłocki | |
+| [@azawlocki](https://github.com/azawlocki) | Artur Zawłocki | artur.zawlocki@gmail.com |
 | [@bobsummerwill](https://github.com/bobsummerwill) | Bob Summerwill | bob@summerwill.net |
 | [@caktux](https://github.com/caktux) | Vincent G | caktux@gmail.com |
 | [@chfast](https://github.com/chfast) | Paweł Bylica | chfast@gmail.com |
@@ -51,7 +51,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@subtly](https://github.com/subtly) | Alex Leverington | nessence@gmail.com |
 | [@vbuterin](https://github.com/vbuterin) | Vitalik Buterin | v@buterin.com |
 | [@yann300](https://github.com/yann300) | Yann Levreau | yann.levreau@gmail.com |
-| [@wanderer](https://github.com/wanderer) | Martin Becze | |
+| [@wanderer](https://github.com/wanderer) | Martin Becze | mjbecze@gmail.com |
 | [@winsvega](https://github.com/winsvega) | Dimitry Koklov | winsvega@mail.ru |
 | [@xcthulhu](https://github.com/xcthulhu) | Matthew Wampler-Doty | matthew.wampler.doty@gmail.com |
 
