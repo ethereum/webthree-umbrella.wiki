@@ -64,7 +64,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@artur-kink](https://github.com/artur-kink) | Artur Kink | Artur.Kink@gmail.com |
 | [@austonst](https://github.com/austonst) | Auston Sterling | austonst@gmail.com |
 | [@bargst](https://github.com/bargst) | Bargst | bargst@wasabout.net |
-| [@csibbitt](https://github.com/csibbitt) |  Chris Sibbett? | csibbitt@gmail.com? |
+| [@csibbitt](https://github.com/csibbitt) |  Chris Sibbitt | csibbitt@gmail.com |
 | [@cdetrio](https://github.com/cdetrio) | Casey Detrio | cdetrio@gmail.com |
 | [@chulsupark](https://github.com/chulsupark) | Chul Su Park? | |
 | [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | dennis.r.mckinnon@gmail.com |
