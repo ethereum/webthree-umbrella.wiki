@@ -45,7 +45,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@msimovic](https://github.com/msimovic) | Marko Simovic | |
 | [@obscuren](https://github.com/obscuren) | Jeffrey Wilcke | stygeo@gmail.com |
 | [@onepremise](https://github.com/onepremise) | Jason Huntley | onepremise@gmail.com |
-| [@programmerTim](https://github.com/programmerTim) | Tim Hughes | |
+| [@programmerTim](https://github.com/programmerTim) | Tim Hughes | tim@twistedfury.com |
 | [@guanqun](https://github.com/guanqun) | Quanqun Lu | guanqun.lu@gmail.com |
 | [@rainbeam](https://github.com/rainbeam) | rain | rainbeam@riseup.net |
 | [@subtly](https://github.com/subtly) | Alex Leverington | nessence@gmail.com |
@@ -103,4 +103,3 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@xeroc](https://github.com/xeroc) | Fabian Schuh | mail@xeroc.org |
 | [@zant95](https://github.com/zant95) | Héctor Molinero | hector@molinero.xyz |
 | [@zelig](https://github.com/zelig) | Viktor Trón | viktor.tron@gmail.com |
-
