@@ -75,32 +75,32 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@fjl](https://github.com/fjl) | Felix Lange | fjl@ethereum.org |
 | [@fossilet](https://github.com/fossilet) | Yongzhi Pan | panyongzhi@gmail.com |
 | [@frewsxcv](https://github.com/frewsxcv) | Corey Farwell | coreyf@rwell.org |
-| [@Gustav-Simonsson](https://github.com/Gustav-Simonsson) | Gustav Simonsson | |
+| [@Gustav-Simonsson](https://github.com/Gustav-Simonsson) | Gustav Simonsson | gustav.simonsson@gmail.com |
 | [@heavyplayer2](https://github.com/heavyplayer2) | Heavy Player | |
 | [@holiman](https://github.com/holiman) | Martin Holst Swende | martin.github@swende.se |
-| [@imifos](https://github.com/imifos) | Tasha Carl | |
+| [@imifos](https://github.com/imifos) | Tasha Carl | imifos@mm.st |
 | [@ijcoe6ru](https://github.com/ijcoe6ru) | | |
-| [@ivan1986](https://github.com/ivan1986) | Ivan Borzenkov | |
+| [@ivan1986](https://github.com/ivan1986) | Ivan Borzenkov | ivan.borzenkov@gmail.com |
 | [@jgabios](https://github.com/jgabios) | Gabriel Munteanu | |
-| [@jorisbontje](https://github.com/jorisbontje) | Joris Bontje | |
-| [@kaustavha](https://github.com/kaustavha) | Kaustav Haldar | |
+| [@jorisbontje](https://github.com/jorisbontje) | Joris Bontje | jorisbontje@gmail.com |
+| [@kaustavha](https://github.com/kaustavha) | Kaustav Haldar | hi@kaustav.me |
 | [@kejace](https://github.com/kejace) | Kristoffer Josefsson | |
 | [@larspensjo](https://github.com/larspensjo) | Lars Pensjö | lars.pensjo@gmail.com |
-| [@Legogris](https://github.com/Legogris) | Robert Edström | |
+| [@Legogris](https://github.com/Legogris) | Robert Edström | robert.edstrom@telia.com? |
 | [@MelissaCole](https://github.com/MelissaCole) | Melissa Cole | |
 | [@moneroexamples](https://github.com/moneroexamples) | mWo | mwo@keemail.me |
-| [@mquandalle](https://github.com/mquandalle) | Maxime Quandalle | |
-| [@nejucomo](https://github.com/nejucomo) | Nathan Wilcox | |
-| [@nicksavers](https://github.com/nicksavers) | Nick Savers | |
+| [@mquandalle](https://github.com/mquandalle) | Maxime Quandalle | maxime@quandalle.com |
+| [@nejucomo](https://github.com/nejucomo) | Nathan Wilcox | nejucomo+github@gmail.com |
+| [@nicksavers](https://github.com/nicksavers) | Nick Savers | nicksavers@gmail.com |
 | [@pompomJuice](https://github.com/pompomJuice) | Vern | |
 | [@psalami](https://github.com/psalami) | Patrick Salami | |
-| [@redsquirrel](https://github.com/redsquirrel) | Dave Hoover | |
-| [@ryepdx](https://github.com/ryepdx) | Ryan Casey | |
+| [@redsquirrel](https://github.com/redsquirrel) | Dave Hoover | dave.hoover@gmail.com |
+| [@ryepdx](https://github.com/ryepdx) | Ryan Casey | ryepdx@gmail.com? |
 | [@SharpCoiner](https://github.com/SharpCoiner) | | |
 | [@smartbitcoin](https://github.com/smartbitcoin) | Jinius Tu | smartbitcoin@gmail.com |
 | [@tymat](https://github.com/tymat) | Anthony Eufemio | ace@dgx.io |
-| [@vipjeffreylee](https://github.com/vipjeffreylee) | Jeffrey Lee | |
-| [@xeroc](https://github.com/xeroc) | Fabian Schuh | |
+| [@vipjeffreylee](https://github.com/vipjeffreylee) | Jeffrey Lee | jeffreylee@qtcn.org |
+| [@xeroc](https://github.com/xeroc) | Fabian Schuh | mail@xeroc.org |
 | [@zant95](https://github.com/zant95) | Héctor Molinero | hector@molinero.xyz |
-| [@zelig](https://github.com/zelig) | Viktor Trón | |
+| [@zelig](https://github.com/zelig) | Viktor Trón | viktor.tron@gmail.com |
 
