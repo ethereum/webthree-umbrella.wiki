@@ -57,8 +57,8 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 ## cpp-ethereum minor contributors (< 100 LOC, 47 people)
 
-| Login | Name | e-mail address |
-|-------|-----------|----------------|
+| Login | Name | e-mail address | Impact if cannot be located |
+|-------|-----------|----------------|----------|
 | [@area](https://github.com/area) | Alex Rea | alex@area.io | 
 | [@AronVanAmmers](https://github.com/AronVanAmmers) | Aron van Ammers | aron@blockstars.io |
 | [@artur-kink](https://github.com/artur-kink) | Artur Kink | Artur.Kink@gmail.com |
@@ -66,7 +66,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@bargst](https://github.com/bargst) | Bargst | bargst@wasabout.net |
 | [@csibbitt](https://github.com/csibbitt) |  Chris Sibbitt | csibbitt@gmail.com |
 | [@cdetrio](https://github.com/cdetrio) | Casey Detrio | cdetrio@gmail.com |
-| [@chulsupark](https://github.com/chulsupark) | Chul Su Park? | |
+| [@chulsupark](https://github.com/chulsupark) | Chul Su Park? | | [1 commit, 37++, Dockerfile](https://github.com/ethereum/cpp-ethereum/commits?author=chulsupark)
 | [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | dennis.r.mckinnon@gmail.com |
 | [@eco](https://github.com/eco) | Brad Anderson | eco@gnuk.net |
 | [@enriquefynn](https://github.com/enriquefynn) | Enrique Fynn | enriquefynn@gmail.com |
@@ -76,7 +76,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@fossilet](https://github.com/fossilet) | Yongzhi Pan | panyongzhi@gmail.com |
 | [@frewsxcv](https://github.com/frewsxcv) | Corey Farwell | coreyf@rwell.org |
 | [@Gustav-Simonsson](https://github.com/Gustav-Simonsson) | Gustav Simonsson | gustav.simonsson@gmail.com |
-| [@heavyplayer2](https://github.com/heavyplayer2) | Heavy Player | |
+| [@heavyplayer2](https://github.com/heavyplayer2) | Heavy Player | | [1 commit, 2++, 9--, README](https://github.com/ethereum/cpp-ethereum/commits?author=heavyplayer2)
 | [@holiman](https://github.com/holiman) | Martin Holst Swende | martin.github@swende.se |
 | [@imifos](https://github.com/imifos) | Tasha Carl | imifos@mm.st |
 | [@ijcoe6ru](https://github.com/ijcoe6ru) | | s6yg1ez3@mail2tor.com |
@@ -87,19 +87,19 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@kejace](https://github.com/kejace) | Kristoffer Josefsson | kejace@gmail.com |
 | [@larspensjo](https://github.com/larspensjo) | Lars Pensjö | lars.pensjo@gmail.com |
 | [@Legogris](https://github.com/Legogris) | Robert Edström | robert.edstrom@telia.com? |
-| [@MelissaCole](https://github.com/MelissaCole) | Melissa Cole | |
+| [@MelissaCole](https://github.com/MelissaCole) | Melissa Cole | | [1 commit, 1++, 1--, README](https://github.com/ethereum/cpp-ethereum/commits?author=MelissaCole)
 | [@moneroexamples](https://github.com/moneroexamples) | mWo | mwo@keemail.me |
 | [@mquandalle](https://github.com/mquandalle) | Maxime Quandalle | maxime@quandalle.com |
 | [@nejucomo](https://github.com/nejucomo) | Nathan Wilcox | nejucomo+github@gmail.com |
 | [@nicksavers](https://github.com/nicksavers) | Nick Savers | nicksavers@gmail.com |
 | [@NikVolf](https://github.com/NikVolf) | Nikolay Volf |  |
-| [@pompomJuice](https://github.com/pompomJuice) | Vern | |
-| [@psalami](https://github.com/psalami) | Patrick Salami | |
+| [@pompomJuice](https://github.com/pompomJuice) | Vern | | [1 commit, 3++, 1--, BlockQueue.cpp](https://github.com/ethereum/cpp-ethereum/commits?author=pompomJuice)
+| [@psalami](https://github.com/psalami) | Patrick Salami | | [3 commits, 51++, 26--](https://github.com/ethereum/cpp-ethereum/commits?author=psalami)
 | [@programonauta](https://github.com/programonauta) | Ricardo de Azevedo Brandao | rbrandao.br@gmail.com |
 | [@redsquirrel](https://github.com/redsquirrel) | Dave Hoover | dave.hoover@gmail.com |
 | [@ryepdx](https://github.com/ryepdx) | Ryan Casey | ryepdx@gmail.com? |
 | [@sebilasse](https://github.com/sebilasse) | Sebastian Lasse | input@sebastianlasse.de |
-| [@SharpCoiner](https://github.com/SharpCoiner) | | |
+| [@SharpCoiner](https://github.com/SharpCoiner) | | | [6 commits, 13++, 8--](https://github.com/ethereum/cpp-ethereum/commits?author=SharpCoiner)
 | [@smartbitcoin](https://github.com/smartbitcoin) | Jinius Tu | smartbitcoin@gmail.com |
 | [@tymat](https://github.com/tymat) | Anthony Eufemio | ace@dgx.io |
 | [@vipjeffreylee](https://github.com/vipjeffreylee) | Jeffrey Lee | jeffreylee@qtcn.org |
