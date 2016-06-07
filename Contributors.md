@@ -18,7 +18,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
-| [@alexvandesande](https://github.com/alexvandesande) | Alex Van De Sande |  alexandrevandesande@gmail.com |
+| [@alexvandesande](https://github.com/alexvandesande) | Alex Van De Sande |  avsa@ethereum.org |
 | [@arkpar](https://github.com/arkpar) | Arkadiy Paronyan | arkady.paronyan@gmail.com |
 | [@autolycus](https://github.com/autolycus) | | |
 | [@azawlocki](https://github.com/azawlocki) | Artur Zawłocki | |
