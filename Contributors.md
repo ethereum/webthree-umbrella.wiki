@@ -79,7 +79,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@heavyplayer2](https://github.com/heavyplayer2) | Heavy Player | |
 | [@holiman](https://github.com/holiman) | Martin Holst Swende | martin.github@swende.se |
 | [@imifos](https://github.com/imifos) | Tasha Carl | imifos@mm.st |
-| [@ijcoe6ru](https://github.com/ijcoe6ru) | | |
+| [@ijcoe6ru](https://github.com/ijcoe6ru) | | s6yg1ez3@mail2tor.com |
 | [@ivan1986](https://github.com/ivan1986) | Ivan Borzenkov | ivan.borzenkov@gmail.com |
 | [@jgabios](https://github.com/jgabios) | Gabriel Munteanu | |
 | [@jorisbontje](https://github.com/jorisbontje) | Joris Bontje | jorisbontje@gmail.com |
