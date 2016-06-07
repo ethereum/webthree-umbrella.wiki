@@ -81,7 +81,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@imifos](https://github.com/imifos) | Tasha Carl | imifos@mm.st |
 | [@ijcoe6ru](https://github.com/ijcoe6ru) | | s6yg1ez3@mail2tor.com |
 | [@ivan1986](https://github.com/ivan1986) | Ivan Borzenkov | ivan.borzenkov@gmail.com |
-| [@jgabios](https://github.com/jgabios) | Gabriel Munteanu | |
+| [@jgabios](https://github.com/jgabios) | Gabriel Munteanu | jajalinux@gmail.com |
 | [@jorisbontje](https://github.com/jorisbontje) | Joris Bontje | jorisbontje@gmail.com |
 | [@kaustavha](https://github.com/kaustavha) | Kaustav Haldar | hi@kaustav.me |
 | [@kejace](https://github.com/kejace) | Kristoffer Josefsson | kejace@gmail.com |
