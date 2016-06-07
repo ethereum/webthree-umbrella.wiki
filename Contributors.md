@@ -92,6 +92,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@mquandalle](https://github.com/mquandalle) | Maxime Quandalle | maxime@quandalle.com |
 | [@nejucomo](https://github.com/nejucomo) | Nathan Wilcox | nejucomo+github@gmail.com |
 | [@nicksavers](https://github.com/nicksavers) | Nick Savers | nicksavers@gmail.com |
+| [@NikVolf](https://github.com/NikVolf) | Nikolay Volf |  |
 | [@pompomJuice](https://github.com/pompomJuice) | Vern | |
 | [@psalami](https://github.com/psalami) | Patrick Salami | |
 | [@programonauta](https://github.com/programonauta) | Ricardo de Azevedo Brandao | rbrandao.br@gmail.com |
