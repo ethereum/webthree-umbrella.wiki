@@ -16,33 +16,33 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 ## cpp-ethereum primary contributors (> 100 LOC, 36 people)
 
-| Login | Name | e-mail address |
-|-------|-----------|----------------|
+| Login | Name | e-mail address | Impact |
+|-------|-----------|----------------|-------|
 | [@alexvandesande](https://github.com/alexvandesande) | Alex Van De Sande |  avsa@ethereum.org |
 | [@arkpar](https://github.com/arkpar) | Arkadiy Paronyan | arkady.paronyan@gmail.com |
-| [@autolycus](https://github.com/autolycus) | | |
+| [@autolycus](https://github.com/autolycus) | | | [10 commits, 482++, 317--](https://github.com/ethereum/cpp-ethereum/commits?author=autolycus)
 | [@azawlocki](https://github.com/azawlocki) | Artur Zawłocki | artur.zawlocki@gmail.com |
 | [@bobsummerwill](https://github.com/bobsummerwill) | Bob Summerwill | bob@summerwill.net |
 | [@caktux](https://github.com/caktux) | Vincent G | caktux@gmail.com |
 | [@chfast](https://github.com/chfast) | Paweł Bylica | chfast@gmail.com |
 | [@chriseth](https://github.com/chriseth) | Christian Reitwießner | christian@reitwiessner.de |
 | [@CJentzsch](https://github.com/CJentzsch) | Christoph Jentzsch | chr.jentzsch@gmail.com |
-| [@CodeShark](https://github.com/CodeShark) | Eric Lombrozo | |
+| [@CodeShark](https://github.com/CodeShark) | Eric Lombrozo | | [14 commits, 417++, 129--](https://github.com/ethereum/cpp-ethereum/commits?author=CodeShark)
 | [@cubedro](https://github.com/cubedro) | Marian Oancea | contact@siteshop.ro |
 | [@danielhams](https://github.com/danielhams) | Daniel Hams | daniel.hams@gmail.com |
 | [@debris](https://github.com/debris) | Marek Kotewicz | marek.kotewicz@gmail.com |
 | [@gavofyork](https://github.com/gavofyork) | Gavin Wood | gavin@quidprocode.co.uk |
 | [@gcolvin](https://github.com/gcolvin) | Greg Colvin | greg@colvin.org |
-| [@Genoil](https://github.com/Genoil) | | |
+| [@Genoil](https://github.com/Genoil) | | | [15 commits, 299++, 146--](https://github.com/ethereum/cpp-ethereum/commits?author=Genoil)
 | [@giact](https://github.com/giact) | Giacomo Tazzari | giacomo.tazzari@gmail.com |
 | [@gluk256](https://github.com/gluk256) | Vlad Gluhovsky | gluk256@gmail.com |
-| [@jesuscript](https://github.com/jesuscript) | Konstantin Kudryavtsev | |
+| [@jesuscript](https://github.com/jesuscript) | Konstantin Kudryavtsev | | [8 commits, 171++, 68--](https://github.com/ethereum/cpp-ethereum/commits?author=jesuscript)
 | [@josephyzhou](https://github.com/josephyzhou) | Joe Zhou | josephyzhou@gmail.com |
 | [@LefterisJP](https://github.com/LefterisJP) | Lefteris Karapetsas | lefteris@refu.co |
 | [@LianaHus](https://github.com/LianaHus) | Liana Husikyan | liana_husikyan@yahoo.com |
 | [@mancoast](https://github.com/mancoast) | Robert Pancoast | RobertPancoast77@gmail.com |
 | [@Mashatan](https://github.com/Mashatan) | Ali Mashatan | ali.mashatan@gmail.com |
-| [@msimovic](https://github.com/msimovic) | Marko Simovic | |
+| [@msimovic](https://github.com/msimovic) | Marko Simovic | | [11 commits, 1580++, 1112--](https://github.com/ethereum/cpp-ethereum/commits?author=msimovic)
 | [@obscuren](https://github.com/obscuren) | Jeffrey Wilcke | stygeo@gmail.com |
 | [@onepremise](https://github.com/onepremise) | Jason Huntley | onepremise@gmail.com |
 | [@programmerTim](https://github.com/programmerTim) | Tim Hughes | tim@twistedfury.com |
@@ -57,7 +57,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 ## cpp-ethereum minor contributors (< 100 LOC, 47 people)
 
-| Login | Name | e-mail address | Impact if cannot be located |
+| Login | Name | e-mail address | Impact |
 |-------|-----------|----------------|----------|
 | [@area](https://github.com/area) | Alex Rea | alex@area.io | 
 | [@AronVanAmmers](https://github.com/AronVanAmmers) | Aron van Ammers | aron@blockstars.io |
