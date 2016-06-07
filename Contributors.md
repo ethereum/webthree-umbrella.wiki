@@ -59,7 +59,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 | Login | Name | e-mail address |
 |-------|-----------|----------------|
-| [@area](https://github.com/area) | Aurel Iancu | awrelll@gmail.com | 
+| [@area](https://github.com/area) | Alex Rea | alex@area.io | 
 | [@AronVanAmmers](https://github.com/AronVanAmmers) | Aron van Ammers | aron@blockstars.io |
 | [@artur-kink](https://github.com/artur-kink) | Artur Kink | Artur.Kink@gmail.com |
 | [@austonst](https://github.com/austonst) | Auston Sterling | austonst@gmail.com |
