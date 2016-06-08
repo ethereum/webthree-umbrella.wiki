@@ -92,7 +92,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@mquandalle](https://github.com/mquandalle) | Maxime Quandalle | maxime@quandalle.com |
 | [@nejucomo](https://github.com/nejucomo) | Nathan Wilcox | nejucomo+github@gmail.com |
 | [@nicksavers](https://github.com/nicksavers) | Nick Savers | nicksavers@gmail.com |
-| [@NikVolf](https://github.com/NikVolf) | Nikolay Volf |  |
+| [@NikVolf](https://github.com/NikVolf) | Nikolay Volf | nikvolf@gmail.com |
 | [@pompomJuice](https://github.com/pompomJuice) | Vern | | [1 commit, 3++, 1--, BlockQueue.cpp](https://github.com/ethereum/cpp-ethereum/commits?author=pompomJuice)
 | [@psalami](https://github.com/psalami) | Patrick Salami | | [3 commits, 51++, 26--](https://github.com/ethereum/cpp-ethereum/commits?author=psalami)
 | [@programonauta](https://github.com/programonauta) | Ricardo de Azevedo Brandao | rbrandao.br@gmail.com |
