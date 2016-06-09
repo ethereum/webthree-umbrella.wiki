@@ -52,7 +52,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@vbuterin](https://github.com/vbuterin) | Vitalik Buterin | v@buterin.com |
 | [@yann300](https://github.com/yann300) | Yann Levreau | yann.levreau@gmail.com |
 | [@wanderer](https://github.com/wanderer) | Martin Becze | mjbecze@gmail.com |
-| [@winsvega](https://github.com/winsvega) | Dimitry Koklov | winsvega@mail.ru |
+| [@winsvega](https://github.com/winsvega) | Dimitry Khoklov | winsvega@mail.ru |
 | [@xcthulhu](https://github.com/xcthulhu) | Matthew Wampler-Doty | matthew.wampler.doty@gmail.com |
 
 ## cpp-ethereum minor contributors (< 100 LOC, 47 people)
