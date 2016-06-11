@@ -48,7 +48,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@programmerTim](https://github.com/programmerTim) | Tim Hughes | tim@twistedfury.com |
 | [@guanqun](https://github.com/guanqun) | Quanqun Lu | guanqun.lu@gmail.com |
 | [@rainbeam](https://github.com/rainbeam) | rain | rainbeam@riseup.net |
-| [@subtly](https://github.com/subtly) | Alex Leverington | nessence@gmail.com | [443 commits, 19518++, 13074--](https://github.com/ethereum/cpp-ethereum/commits?author=subtly)
+| [@subtly](https://github.com/subtly) | Alex Leverington | nessence@gmail.com |
 | [@vbuterin](https://github.com/vbuterin) | Vitalik Buterin | v@buterin.com |
 | [@yann300](https://github.com/yann300) | Yann Levreau | yann.levreau@gmail.com |
 | [@wanderer](https://github.com/wanderer) | Martin Becze | mjbecze@gmail.com |
