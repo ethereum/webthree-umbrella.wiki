@@ -42,7 +42,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@LianaHus](https://github.com/LianaHus) | Liana Husikyan | liana_husikyan@yahoo.com |
 | [@mancoast](https://github.com/mancoast) | Robert Pancoast | RobertPancoast77@gmail.com |
 | [@Mashatan](https://github.com/Mashatan) | Ali Mashatan | ali.mashatan@gmail.com |
-| [@msimovic](https://github.com/msimovic) | Marko Simovic | | [11 commits, 1580++, 1112--](https://github.com/ethereum/cpp-ethereum/commits?author=msimovic)
+| [@msimovic](https://github.com/msimovic) | Marko Simovic | markobarko@gmail.com | [11 commits, 1580++, 1112--](https://github.com/ethereum/cpp-ethereum/commits?author=msimovic)
 | [@obscuren](https://github.com/obscuren) | Jeffrey Wilcke | stygeo@gmail.com |
 | [@onepremise](https://github.com/onepremise) | Jason Huntley | onepremise@gmail.com |
 | [@programmerTim](https://github.com/programmerTim) | Tim Hughes | tim@twistedfury.com |
