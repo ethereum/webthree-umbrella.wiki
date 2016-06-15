@@ -33,7 +33,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@debris](https://github.com/debris) | Marek Kotewicz | marek.kotewicz@gmail.com |
 | [@gavofyork](https://github.com/gavofyork) | Gavin Wood | gavin@quidprocode.co.uk |
 | [@gcolvin](https://github.com/gcolvin) | Greg Colvin | greg@colvin.org |
-| [@Genoil](https://github.com/Genoil) | | | [15 commits, 299++, 146--](https://github.com/ethereum/cpp-ethereum/commits?author=Genoil)
+| [@Genoil](https://github.com/Genoil) | | https://gitter.im/Genoil |
 | [@giact](https://github.com/giact) | Giacomo Tazzari | giacomo.tazzari@gmail.com |
 | [@gluk256](https://github.com/gluk256) | Vlad Gluhovsky | gluk256@gmail.com |
 | [@jesuscript](https://github.com/jesuscript) | Konstantin Kudryavtsev | konstantin.k.ed@gmail.com |
