@@ -36,7 +36,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@Genoil](https://github.com/Genoil) | | | [15 commits, 299++, 146--](https://github.com/ethereum/cpp-ethereum/commits?author=Genoil)
 | [@giact](https://github.com/giact) | Giacomo Tazzari | giacomo.tazzari@gmail.com |
 | [@gluk256](https://github.com/gluk256) | Vlad Gluhovsky | gluk256@gmail.com |
-| [@jesuscript](https://github.com/jesuscript) | Konstantin Kudryavtsev | | [8 commits, 171++, 68--](https://github.com/ethereum/cpp-ethereum/commits?author=jesuscript)
+| [@jesuscript](https://github.com/jesuscript) | Konstantin Kudryavtsev | konstantin.k.ed@gmail.com |
 | [@josephyzhou](https://github.com/josephyzhou) | Joe Zhou | josephyzhou@gmail.com |
 | [@LefterisJP](https://github.com/LefterisJP) | Lefteris Karapetsas | lefteris@refu.co |
 | [@LianaHus](https://github.com/LianaHus) | Liana Husikyan | liana_husikyan@yahoo.com |
