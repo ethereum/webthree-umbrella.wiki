@@ -38,7 +38,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@gluk256](https://github.com/gluk256) | Vlad Gluhovsky | gluk256@gmail.com |
 | [@jesuscript](https://github.com/jesuscript) | Konstantin Kudryavtsev | konstantin.k.ed@gmail.com |
 | [@josephyzhou](https://github.com/josephyzhou) | Joe Zhou | josephyzhou@gmail.com |
-| [@LefterisJP](https://github.com/LefterisJP) | Lefteris Karapetsas | lefteris@refu.co |
+| [@LefterisJP](https://github.com/LefterisJP) | Eleftherios Karapetsas | lefteris@refu.co |
 | [@LianaHus](https://github.com/LianaHus) | Liana Husikyan | liana_husikyan@yahoo.com |
 | [@mancoast](https://github.com/mancoast) | Robert Pancoast | RobertPancoast77@gmail.com |
 | [@Mashatan](https://github.com/Mashatan) | Ali Mashatan | ali.mashatan@gmail.com |
