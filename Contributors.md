@@ -27,7 +27,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@chfast](https://github.com/chfast) | Paweł Bylica | chfast@gmail.com |
 | [@chriseth](https://github.com/chriseth) | Christian Reitwießner | christian@reitwiessner.de |
 | [@CJentzsch](https://github.com/CJentzsch) | Christoph Jentzsch | chr.jentzsch@gmail.com |
-| [@CodeShark](https://github.com/CodeShark) | Eric Lombrozo | | [14 commits, 417++, 129--](https://github.com/ethereum/cpp-ethereum/commits?author=CodeShark)
+| [@CodeShark](https://github.com/CodeShark) | Eric Lombrozo | elombrozo@gmail.com | |
 | [@cubedro](https://github.com/cubedro) | Marian Oancea | contact@siteshop.ro |
 | [@danielhams](https://github.com/danielhams) | Daniel Hams | daniel.hams@gmail.com |
 | [@debris](https://github.com/debris) | Marek Kotewicz | marek.kotewicz@gmail.com |
