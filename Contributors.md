@@ -89,6 +89,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@kejace](https://github.com/kejace) | Kristoffer Josefsson | kejace@gmail.com |
 | [@larspensjo](https://github.com/larspensjo) | Lars Pensjö | lars.pensjo@gmail.com |
 | [@Legogris](https://github.com/Legogris) | Robert Edström | robert.edstrom@telia.com? |
+| [@lvella](https://github.com/lvella) | Lucas Clemente Vella | |
 | [@MelissaCole](https://github.com/MelissaCole) | Melissa Cole | | [1 commit, 1++, 1--, README](https://github.com/ethereum/cpp-ethereum/commits?author=MelissaCole)
 | [@moneroexamples](https://github.com/moneroexamples) | mWo | mwo@keemail.me |
 | [@mquandalle](https://github.com/mquandalle) | Maxime Quandalle | maxime@quandalle.com |
