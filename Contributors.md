@@ -68,6 +68,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@csibbitt](https://github.com/csibbitt) |  Chris Sibbitt | csibbitt@gmail.com |
 | [@cdetrio](https://github.com/cdetrio) | Casey Detrio | cdetrio@gmail.com |
 | [@chulsupark](https://github.com/chulsupark) | Chul Su Park? | | [1 commit, 37++, Dockerfile](https://github.com/ethereum/cpp-ethereum/commits?author=chulsupark)
+| [@ddaws](https://github.com/ddaws) | Dawson Reid | dreid.93@gmail.com |
 | [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | dennis.r.mckinnon@gmail.com |
 | [@eco](https://github.com/eco) | Brad Anderson | eco@gnuk.net |
 | [@enriquefynn](https://github.com/enriquefynn) | Enrique Fynn | enriquefynn@gmail.com |
