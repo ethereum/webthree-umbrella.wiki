@@ -59,6 +59,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 
 | Login | Name | e-mail address | Impact |
 |-------|-----------|----------------|----------|
+| [@5chdn](https://github.com/5chdn) | Afri Schoedon | | 
 | [@area](https://github.com/area) | Alex Rea | alex@area.io | 
 | [@AronVanAmmers](https://github.com/AronVanAmmers) | Aron van Ammers | aron@blockstars.io |
 | [@artur-kink](https://github.com/artur-kink) | Artur Kink | Artur.Kink@gmail.com |
