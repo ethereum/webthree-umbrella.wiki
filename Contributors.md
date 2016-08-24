@@ -66,7 +66,6 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@austonst](https://github.com/austonst) | Auston Sterling | austonst@gmail.com |
 | [@bargst](https://github.com/bargst) | Bargst | bargst@wasabout.net |
 | [@csibbitt](https://github.com/csibbitt) |  Chris Sibbitt | csibbitt@gmail.com |
-| [@cdetrio](https://github.com/cdetrio) | Casey Detrio | cdetrio@gmail.com |
 | [@ddaws](https://github.com/ddaws) | Dawson Reid | dreid.93@gmail.com |
 | [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | dennis.r.mckinnon@gmail.com |
 | [@eco](https://github.com/eco) | Brad Anderson | eco@gnuk.net |
