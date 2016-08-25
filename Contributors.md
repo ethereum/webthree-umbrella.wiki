@@ -23,7 +23,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@autolycus](https://github.com/autolycus) | | | [10 commits, 482++, 317--](https://github.com/ethereum/cpp-ethereum/commits?author=autolycus)
 | [@azawlocki](https://github.com/azawlocki) | Artur Zawłocki | artur.zawlocki@gmail.com |
 | [@bobsummerwill](https://github.com/bobsummerwill) | Bob Summerwill | bob@summerwill.net |
-| [@caktux](https://github.com/caktux) | Vincent G | caktux@gmail.com |
+| [@caktux](https://github.com/caktux) | Vincent Gariepy | caktux@gmail.com |
 | [@chfast](https://github.com/chfast) | Paweł Bylica | chfast@gmail.com |
 | [@chriseth](https://github.com/chriseth) | Christian Reitwießner | christian@reitwiessner.de |
 | [@CJentzsch](https://github.com/CJentzsch) | Christoph Jentzsch | chr.jentzsch@gmail.com |
