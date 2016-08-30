@@ -65,6 +65,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@artur-kink](https://github.com/artur-kink) | Artur Kink | Artur.Kink@gmail.com |
 | [@austonst](https://github.com/austonst) | Auston Sterling | austonst@gmail.com |
 | [@bargst](https://github.com/bargst) | Bargst | bargst@wasabout.net |
+| [@blockchaindev](https://github.com/blockchaindev) | Christopher Gilbert | cg@clearmatics.com |
 | [@csibbitt](https://github.com/csibbitt) |  Chris Sibbitt | csibbitt@gmail.com |
 | [@ddaws](https://github.com/ddaws) | Dawson Reid | dreid.93@gmail.com |
 | [@dennismckinnon](https://github.com/dennismckinnon) | Dennis Mckinnon | dennis.r.mckinnon@gmail.com |
@@ -101,3 +102,4 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@xeroc](https://github.com/xeroc) | Fabian Schuh | mail@xeroc.org |
 | [@zant95](https://github.com/zant95) | Héctor Molinero | hector@molinero.xyz |
 | [@zelig](https://github.com/zelig) | Viktor Trón | viktor.tron@gmail.com |
+ 
