@@ -95,7 +95,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@psalami](https://github.com/psalami) | Patrick Salami | patrick.salami@gmail.com |
 | [@programonauta](https://github.com/programonauta) | Ricardo de Azevedo Brandao | rbrandao.br@gmail.com |
 | [@redsquirrel](https://github.com/redsquirrel) | Dave Hoover | dave.hoover@gmail.com |
-| [@SharpCoiner](https://github.com/SharpCoiner) | | | [6 commits, 13++, 8--](https://github.com/ethereum/cpp-ethereum/commits?author=SharpCoiner)
+| [@SharpCoiner](https://github.com/SharpCoiner) | Georg Juri Abramov | | [6 commits, 13++, 8--](https://github.com/ethereum/cpp-ethereum/commits?author=SharpCoiner)
 | [@smartbitcoin](https://github.com/smartbitcoin) | Jinius Tu | smartbitcoin@gmail.com |
 | [@tymat](https://github.com/tymat) | Anthony Eufemio | ace@dgx.io |
 | [@vipjeffreylee](https://github.com/vipjeffreylee) | Jeffrey Lee | jeffreylee@qtcn.org |
