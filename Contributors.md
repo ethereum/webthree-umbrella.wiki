@@ -86,6 +86,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@kejace](https://github.com/kejace) | Kristoffer Josefsson | kejace@gmail.com |
 | [@larspensjo](https://github.com/larspensjo) | Lars Pensjö | lars.pensjo@gmail.com |
 | [@Legogris](https://github.com/Legogris) | Robert Edström | robert.edstrom@gmail.com |
+| @lotrf3 | Allan Rempel | allan.c.rempel@gmail.com |
 | [@lvella](https://github.com/lvella) | Lucas Clemente Vella | |
 | [@moneroexamples](https://github.com/moneroexamples) | mWo | mwo@keemail.me |
 | [@nejucomo](https://github.com/nejucomo) | Nathan Wilcox | nejucomo+github@gmail.com |
