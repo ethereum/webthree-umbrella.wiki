@@ -20,7 +20,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 |-------|-----------|----------------|-------|
 | [@alexvandesande](https://github.com/alexvandesande) | Alex Van De Sande |  avsa@ethereum.org |
 | [@arkpar](https://github.com/arkpar) | Arkadiy Paronyan | arkady.paronyan@gmail.com |
-| [@autolycus](https://github.com/autolycus) | Carl Allendorph | | [10 commits, 482++, 317--](https://github.com/ethereum/cpp-ethereum/commits?author=autolycus)
+| [@autolycus](https://github.com/autolycus) | Carl Allendorph | callendorph@gmail.com |
 | [@azawlocki](https://github.com/azawlocki) | Artur Zawłocki | artur.zawlocki@gmail.com |
 | [@bobsummerwill](https://github.com/bobsummerwill) | Bob Summerwill | bob@summerwill.net |
 | [@caktux](https://github.com/caktux) | Vincent Gariepy | caktux@gmail.com |
