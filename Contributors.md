@@ -75,6 +75,7 @@ It does not include the (optional) [evmjit repository](https://github.com/ethere
 | [@fjl](https://github.com/fjl) | Felix Lange | fjl@ethereum.org |
 | [@fossilet](https://github.com/fossilet) | Yongzhi Pan | panyongzhi@gmail.com |
 | [@frewsxcv](https://github.com/frewsxcv) | Corey Farwell | coreyf@rwell.org |
+| [@gustavkampp](https://github.com/gustavkampp) | Gustav Kampp | gustavkampp@gmail.com |
 | [@Gustav-Simonsson](https://github.com/Gustav-Simonsson) | Gustav Simonsson | gustav.simonsson@gmail.com |
 | [@holiman](https://github.com/holiman) | Martin Holst Swende | martin.github@swende.se |
 | [@imifos](https://github.com/imifos) | Tasha Carl | imifos@mm.st |
